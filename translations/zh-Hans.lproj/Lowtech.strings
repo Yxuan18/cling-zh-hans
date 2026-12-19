@@ -1,0 +1,230 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>%@ and %@</key>
+	<string>%1$@ 和 %2$@</string>
+	<key>%@ are running and may be blocking %@. Allow %@ to connect to paddle.com and paddleapi.com in %@, then try again.</key>
+	<string>%1$@ 正在运行，可能阻止了 %2$@。请在 %4$@ 中允许 %3$@ 连接 paddle.com 和 paddleapi.com，然后重试。</string>
+	<key>%@ is running and may be blocking %@. Allow %@ to connect to paddle.com and paddleapi.com in %@, then try again.</key>
+	<string>%1$@ 正在运行，可能阻止了 %2$@。请在 %4$@ 中允许 %3$@ 连接 paddle.com 和 paddleapi.com，然后重试。</string>
+	<key>12 hours</key>
+	<string>12 小时</string>
+	<key>3 days</key>
+	<string>3 天</string>
+	<key>3 hours</key>
+	<string>3 小时</string>
+	<key>6 hours</key>
+	<string>6 小时</string>
+	<key>Activate</key>
+	<string>激活</string>
+	<key>Automatic updates</key>
+	<string>自动更新</string>
+	<key>Beta</key>
+	<string>测试版</string>
+	<key>Buy</key>
+	<string>购买</string>
+	<key>Caps Lock</key>
+	<string>Caps Lock</string>
+	<key>Changelog</key>
+	<string>更新日志</string>
+	<key>Check Now</key>
+	<string>立即检查</string>
+	<key>Check and notify</key>
+	<string>检查并通知</string>
+	<key>Check automatically</key>
+	<string>自动检查</string>
+	<key>Check for Updates</key>
+	<string>检查更新</string>
+	<key>Check for updates</key>
+	<string>检查更新</string>
+	<key>Check interval</key>
+	<string>检查间隔</string>
+	<key>Check that you copied the code from the right receipt, then try again.</key>
+	<string>请检查你是否从正确的收据中拷贝了代码，然后重试。</string>
+	<key>Check your internet connection, VPN or firewall, then try again.</key>
+	<string>请检查网络连接、VPN 或防火墙，然后重试。</string>
+	<key>Choose</key>
+	<string>选取</string>
+	<key>Choose a file</key>
+	<string>选取文件</string>
+	<key>Choose your working directory</key>
+	<string>选择工作目录</string>
+	<key>Close Window</key>
+	<string>关闭窗口</string>
+	<key>Command</key>
+	<string>Command</string>
+	<key>Contact</key>
+	<string>联系</string>
+	<key>Contact support if you think this is a mistake.</key>
+	<string>如果你认为这是误操作，请联系支持。</string>
+	<key>Control</key>
+	<string>Control</string>
+	<key>Copied!</key>
+	<string>已拷贝！</string>
+	<key>Copy</key>
+	<string>拷贝</string>
+	<key>Cut</key>
+	<string>剪切</string>
+	<key>Daily</key>
+	<string>每天</string>
+	<key>Dialog</key>
+	<string>对话框</string>
+	<key>Edit</key>
+	<string>编辑</string>
+	<key>Error</key>
+	<string>错误</string>
+	<key>Every 12 hours</key>
+	<string>每 12 小时</string>
+	<key>Every 3 days</key>
+	<string>每 3 天</string>
+	<key>Every 3 hours</key>
+	<string>每 3 小时</string>
+	<key>Every 6 hours</key>
+	<string>每 6 小时</string>
+	<key>Fn</key>
+	<string>Fn</string>
+	<key>Gentle</key>
+	<string>温和</string>
+	<key>Hourly</key>
+	<string>每小时</string>
+	<key>Install silently</key>
+	<string>静默安装</string>
+	<key>It was refunded or disabled. Contact support if you think this is a mistake.</key>
+	<string>它已被退款或停用。如果你认为这是误操作，请联系支持。</string>
+	<key>Left Command</key>
+	<string>左 Command</string>
+	<key>Left Control</key>
+	<string>左 Control</string>
+	<key>Left Option</key>
+	<string>左 Option</string>
+	<key>Left Shift</key>
+	<string>左 Shift</string>
+	<key>Licence</key>
+	<string>许可证</string>
+	<key>Licence:</key>
+	<string>许可证：</string>
+	<key>Licensed on this Mac</key>
+	<string>已在此 Mac 上授权</string>
+	<key>Links</key>
+	<string>链接</string>
+	<key>Loading...</key>
+	<string>正在加载...</string>
+	<key>Machine ID: %@</key>
+	<string>机器 ID：%@</string>
+	<key>Made by "%@"</key>
+	<string>由“%@”制作</string>
+	<key>Manage</key>
+	<string>管理</string>
+	<key>Never</key>
+	<string>从不</string>
+	<key>No shortcuts found</key>
+	<string>找不到快捷键</string>
+	<key>Not activated</key>
+	<string>未激活</string>
+	<key>OK</key>
+	<string>好</string>
+	<key>Off</key>
+	<string>关闭</string>
+	<key>Open the shortcut in the Shortcuts app for editing</key>
+	<string>在“快捷指令”App 中打开该快捷指令以编辑</string>
+	<key>Option</key>
+	<string>Option</string>
+	<key>Other</key>
+	<string>其他</string>
+	<key>Paddle couldn't activate this licence</key>
+	<string>Paddle 无法激活此许可证</string>
+	<key>Paddle is blocked in /etc/hosts</key>
+	<string>Paddle 在 /etc/hosts 中被阻止</string>
+	<key>Paddle's servers can't be reached</key>
+	<string>无法连接 Paddle 服务器</string>
+	<key>Paste</key>
+	<string>粘贴</string>
+	<key>Quit</key>
+	<string>退出</string>
+	<key>Redo</key>
+	<string>重做</string>
+	<key>Release</key>
+	<string>正式版</string>
+	<key>Renew it or buy a new licence, then activate again.</key>
+	<string>请续订或购买新许可证，然后重新激活。</string>
+	<key>Right Command</key>
+	<string>右 Command</string>
+	<key>Right Control</key>
+	<string>右 Control</string>
+	<key>Right Option</key>
+	<string>右 Option</string>
+	<key>Right Shift</key>
+	<string>右 Shift</string>
+	<key>Select All</key>
+	<string>全选</string>
+	<key>Select shortcut</key>
+	<string>选择快捷键</string>
+	<key>Send anonymous error reports</key>
+	<string>发送匿名错误报告</string>
+	<key>Shift</key>
+	<string>Shift</string>
+	<key>Show this menu</key>
+	<string>显示此菜单</string>
+	<key>Source</key>
+	<string>源代码</string>
+	<key>This licence code doesn't match %@</key>
+	<string>此许可证代码与 %@ 不匹配</string>
+	<key>This licence has expired</key>
+	<string>此许可证已过期</string>
+	<key>This licence isn't active</key>
+	<string>此许可证未激活</string>
+	<key>This licence was disabled after a chargeback</key>
+	<string>此许可证因拒付而被停用</string>
+	<key>Trial</key>
+	<string>试用</string>
+	<key>Trial (1 day left)</key>
+	<string>试用（剩余 1 天）</string>
+	<key>Trial, 1 day remaining</key>
+	<string>试用，剩余 1 天</string>
+	<key>Try again, and contact support if it keeps failing.</key>
+	<string>请重试；如果持续失败，请联系支持。</string>
+	<key>Undo</key>
+	<string>撤销</string>
+	<key>Update channel</key>
+	<string>更新通道</string>
+	<key>Update reminder</key>
+	<string>更新提醒</string>
+	<key>Updates</key>
+	<string>更新</string>
+	<key>Version</key>
+	<string>版本</string>
+	<key>Version:</key>
+	<string>版本：</string>
+	<key>View the changelog</key>
+	<string>查看更新日志</string>
+	<key>Website</key>
+	<string>网站</string>
+	<key>Weekly</key>
+	<string>每周</string>
+	<key>Your anonymous error-report ID. Click to copy and include it when reporting an issue.</key>
+	<string>你的匿名错误报告 ID。点按可拷贝，并在报告问题时附上它。</string>
+	<key>Your hosts file sends Paddle's servers to this Mac, so %@ can't reach them to activate the licence. Remove the lines below from /etc/hosts, then try again.</key>
+	<string>你的 hosts 文件将 Paddle 的服务器指向了这台 Mac，导致 %@ 无法连接它们来激活许可证。请从 /etc/hosts 中移除以下行，然后重试。</string>
+	<key>active</key>
+	<string>已激活</string>
+	<key>day</key>
+	<string>天</string>
+	<key>every</key>
+	<string>每</string>
+	<key>hour</key>
+	<string>小时</string>
+	<key>inactive</key>
+	<string>未激活</string>
+	<key>trial</key>
+	<string>试用</string>
+	<key>v%@ available</key>
+	<string>v%@ 可用</string>
+	<key>week</key>
+	<string>周</string>
+	<key>⇧ shift</key>
+	<string>⇧ shift</string>
+	<key>⇪ capslock</key>
+	<string>⇪ capslock</string>
+</dict>
+</plist>

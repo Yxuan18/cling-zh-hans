@@ -1,0 +1,2650 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key> Open</key>
+	<string> 打开</string>
+	<key> Paste to %@</key>
+	<string> 粘贴到 %@</string>
+	<key> · ~90ms</key>
+	<string> · ~90 毫秒</string>
+	<key>%@</key>
+	<string>%@</string>
+	<key>%@
+
+~/.local/bin is not in your shell PATH. Add it automatically to your shell config files?</key>
+	<string>%@
+
+~/.local/bin 不在你的 shell PATH 中。要自动将其添加到 shell 配置文件吗？</string>
+	<key>%@ %lld-bit</key>
+	<string>%1$@ %2$lld 位</string>
+	<key>%@ (%@)</key>
+	<string>%1$@ (%2$@)</string>
+	<key>%@ + %lld more files</key>
+	<string>%1$@ + 另外 %2$lld 个文件</string>
+	<key>%@ Ignore File</key>
+	<string>%@ 忽略文件</string>
+	<key>%@ Quicklook</key>
+	<string>%@ 快速查看</string>
+	<key>%@ and %@</key>
+	<string>%1$@ 和 %2$@</string>
+	<key>%@ conflicts with %@. Shortcut cleared.</key>
+	<string>%1$@ 与 %2$@ 冲突。快捷键已清除。</string>
+	<key>%@ has a layout that can't be edited safely.</key>
+	<string>%@ 的布局无法安全编辑。</string>
+	<key>%@ ignore</key>
+	<string>%@ 忽略</string>
+	<key>%@ ignore file</key>
+	<string>%@ 忽略文件</string>
+	<key>%@ is not a JSON object.</key>
+	<string>%@ 不是 JSON 对象。</string>
+	<key>%@ may need a reindex</key>
+	<string>%@ 可能需要重新索引</string>
+	<key>%@ on disk · %@ in memory</key>
+	<string>磁盘上 %1$@ · 内存中 %2$@</string>
+	<key>%@ seconds</key>
+	<string>%@ 秒</string>
+	<key>%@ since %@</key>
+	<string>%1$@，自 %2$@ 起</string>
+	<key>%@ to toggle</key>
+	<string>%@ 切换</string>
+	<key>%@ uncompressed</key>
+	<string>%@ 未压缩</string>
+	<key>%@ wants to keep its debug logs.</key>
+	<string>%@ 想要保留其调试日志。</string>
+	<key>%@ was downloaded</key>
+	<string>%@ 已下载</string>
+	<key>%@ was downloaded %lld×</key>
+	<string>%1$@ 已下载 %2$lld 次</string>
+	<key>%@ · %@</key>
+	<string>%1$@ · %2$@</string>
+	<key>%@, disconnected</key>
+	<string>%@，已断开连接</string>
+	<key>%@, took %@</key>
+	<string>%1$@，耗时 %2$@</string>
+	<key>%@. Click to exclude any .%@ file here.</key>
+	<string>%1$@。点按以在此处排除所有 .%2$@ 文件。</string>
+	<key>%@. Click to exclude any name here.</key>
+	<string>%@。点按以在此处排除所有同名内容。</string>
+	<key>%@. Click to match any .%@ file here.</key>
+	<string>%1$@。点按以在此处匹配所有 .%2$@ 文件。</string>
+	<key>%@. Click to match any name here.</key>
+	<string>%@。点按以在此处匹配所有同名内容。</string>
+	<key>%@/min</key>
+	<string>%@/分钟</string>
+	<key>%lld</key>
+	<string>%lld</string>
+	<key>%lld active</key>
+	<string>%lld 项启用</string>
+	<key>%lld added</key>
+	<string>已添加 %lld</string>
+	<key>%lld apps</key>
+	<string>%lld 个 App</string>
+	<key>%lld d %lld h left</key>
+	<string>剩余 %1$lld 天 %2$lld 小时</string>
+	<key>%lld dpi</key>
+	<string>%lld dpi</string>
+	<key>%lld drives</key>
+	<string>%lld 个驱动器</string>
+	<key>%lld drives, %lld disconnected</key>
+	<string>%1$lld 个驱动器，%2$lld 个已断开</string>
+	<key>%lld h %lld min left</key>
+	<string>剩余 %1$lld 小时 %2$lld 分钟</string>
+	<key>%lld hour</key>
+	<string>%lld 小时</string>
+	<key>%lld milliseconds</key>
+	<string>%lld 毫秒</string>
+	<key>%lld min</key>
+	<string>%lld 分钟</string>
+	<key>%lld min left</key>
+	<string>剩余 %lld 分钟</string>
+	<key>%lld of %lld</key>
+	<string>%1$lld / %2$lld</string>
+	<key>%lld of %lld active</key>
+	<string>%1$lld / %2$lld 启用</string>
+	<key>%lld of other types</key>
+	<string>%lld 个其他类型</string>
+	<key>%lld paths selected. Smart suggestions are off for large selections, so each path is excluded exactly.</key>
+	<string>已选择 %lld 个路径。选择较多时智能建议已关闭，因此每个路径都会被精确排除。</string>
+	<key>%lld runs</key>
+	<string>%lld 次运行</string>
+	<key>%lld seconds · %@ lines</key>
+	<string>%1$lld 秒 · %2$@ 行</string>
+	<key>%lld selected</key>
+	<string>已选择 %lld 项</string>
+	<key>%lld selected paths</key>
+	<string>已选择 %lld 个路径</string>
+	<key>%lld similar</key>
+	<string>%lld 个相似项</string>
+	<key>%lldd</key>
+	<string>%lld天</string>
+	<key>%lldd %lldh</key>
+	<string>%1$lld天 %2$lld小时</string>
+	<key>%lldh</key>
+	<string>%lld小时</string>
+	<key>%lldh %lldm</key>
+	<string>%1$lld小时 %2$lld分钟</string>
+	<key>%lldm</key>
+	<string>%lld分钟</string>
+	<key>%lldm %@s</key>
+	<string>%1$lld分钟 %2$@秒</string>
+	<key>%llds</key>
+	<string>%lld秒</string>
+	<key>'cat finds vacation, not contact</key>
+	<string>“cat”会找到 vacation，而不是 contact</string>
+	<key>**Pattern syntax:**
+
+1. **Wildcards**: You can use asterisks (`*`) as wildcards to match multiple characters or directories at any level. For example, `*.jpg` will match all files with the .jpg extension, such as `image.jpg` or `photo.jpg`. Similarly, `*.pdf` will match any PDF files.
+
+2. **Directory names**: You can specify directories in patterns by ending the pattern with a slash (/). For instance, `images/` will match all files or directories named "images" or residing within an "images" directory.
+
+3. **Negation**: Prefixing a pattern with an exclamation mark (!) negates the pattern, instructing the app to include files that would otherwise be excluded. For example, `!important.pdf` would include a file named "important.pdf" even if it satisfies other exclusion patterns.
+
+4. **Comments**: You can include comments by adding a hash symbol (`#`) at the beginning of the line. These comments are ignored by the app and serve as helpful annotations for humans.
+
+*More complex patterns can be found in the [gitignore documentation](https://git-scm.com/docs/gitignore#_pattern_format).*
+
+**Examples:**
+
+`# Ignore all hidden files starting with a period character (dotfiles)`
+`.*`
+` `
+`# Ignore all files and subfolders of app bundles`
+`*.app/*`
+` `
+`# Exclude all files in a "DontSearch" directory`
+`DontSearch/`
+` `
+`# Exclude all files with the `.temp` extension`
+`*.temp`
+` `
+`# Exclude invoices (PDF files starting with "invoice-")`
+`invoice-*.pdf`
+` `
+`# Exclude a specific file named "confidential.pdf"`
+`confidential.pdf`
+` `
+`# Include a specific file named "important.pdf" even if it matches other patterns`
+`!important.pdf`</key>
+	<string>**模式语法：**
+
+1. **通配符**：可以使用星号（`*`）作为通配符，匹配任意层级的多个字符或目录。例如，`*.jpg` 会匹配所有扩展名为 .jpg 的文件，如 `image.jpg` 或 `photo.jpg`。同样，`*.pdf` 会匹配任何 PDF 文件。
+
+2. **目录名**：在模式末尾加斜杠 (/)，即可在模式中指定目录。例如，`images/` 会匹配所有名为“images”的文件或目录，或位于“images”目录内的内容。
+
+3. **否定**：在模式前加感叹号 (!) 表示否定，指示应用包含原本会被排除的文件。例如，`!important.pdf` 会包含名为“important.pdf”的文件，即使它符合其他排除模式。
+
+4. **注释**：在行首添加井号（`#`）可添加注释。应用会忽略这些注释，它们只是方便人阅读的说明。
+
+*更复杂的模式可参阅 [gitignore 文档](https://git-scm.com/docs/gitignore#_pattern_format)。*
+
+**示例：**
+
+`# 忽略所有以句点开头的隐藏文件（点文件）`
+`.*`
+` `
+`# 忽略 App 包中的所有文件和子文件夹`
+`*.app/*`
+` `
+`# 排除“DontSearch”目录中的所有文件`
+`DontSearch/`
+` `
+`# 排除所有 `.temp` 扩展名的文件`
+`*.temp`
+` `
+`# 排除发票（以 "invoice-" 开头的 PDF 文件）`
+`invoice-*.pdf`
+` `
+`# 排除名为 "confidential.pdf" 的特定文件`
+`confidential.pdf`
+` `
+`# 即使匹配其他模式，也包含名为 "important.pdf" 的特定文件`
+`!important.pdf`</string>
+	<key>**`%@ + %@`** to show/hide Cling</key>
+	<string>**`%@ + %@`** 显示/隐藏 Cling</string>
+	<key>**`%@`** to show/hide Cling</key>
+	<string>**`%@`** 显示/隐藏 Cling</string>
+	<key>**`⌃ Tab`** to switch to the floating bar</key>
+	<string>**`⌃ Tab`** 切换到浮动栏</string>
+	<key>+</key>
+	<string>+</string>
+	<key>+ %lld more</key>
+	<string>+ 另外 %lld 个</string>
+	<key>+%lld more</key>
+	<string>还有 %lld 个</string>
+	<key>/</key>
+	<string>/</string>
+	<key>/path/to/file/or/folder</key>
+	<string>/path/to/file/or/folder</string>
+	<key>1</key>
+	<string>1</string>
+	<key>1 day</key>
+	<string>1 天</string>
+	<key>1 hour</key>
+	<string>1 小时</string>
+	<key>1 month</key>
+	<string>1 个月</string>
+	<key>100</key>
+	<string>100</string>
+	<key>1000</key>
+	<string>1000</string>
+	<key>10000</key>
+	<string>10000</string>
+	<key>14 days</key>
+	<string>14 天</string>
+	<key>2</key>
+	<string>2</string>
+	<key>2000</key>
+	<string>2000</string>
+	<key>3</key>
+	<string>3</string>
+	<key>3 changes</key>
+	<string>3 项更改</string>
+	<key>3 days</key>
+	<string>3 天</string>
+	<key>30 days</key>
+	<string>30 天</string>
+	<key>4</key>
+	<string>4</string>
+	<key>5</key>
+	<string>5</string>
+	<key>5 runs</key>
+	<string>5 次运行</string>
+	<key>500</key>
+	<string>500</string>
+	<key>5000</key>
+	<string>5000</string>
+	<key>50\$ finds price 50$.pdf</key>
+	<string>50\$ 会找到 price 50$.pdf</string>
+	<key>6 results</key>
+	<string>6 个结果</string>
+	<key>7 days</key>
+	<string>7 天</string>
+	<key>&lt;1/min</key>
+	<string>&lt;1/分钟</string>
+	<key>A folder or file name that starts with this</key>
+	<string>以这段文本开头的文件夹或文件名</string>
+	<key>A folder with this name, and everything inside it</key>
+	<string>此名称的文件夹及其中的所有内容</string>
+	<key>A name that ends with this (file type optional)</key>
+	<string>以此结尾的名称（文件类型可选）</string>
+	<key>A script runs arbitrary code on the files you select.
+
+Without human verification, it can result in irretrievable file losses as scripts are not sandboxed in any way.</key>
+	<string>脚本会在你选中的文件上运行任意代码。
+
+由于脚本没有任何沙盒限制，未经人工核实可能导致文件不可恢复地丢失。</string>
+	<key>A small system task that keeps debug lines for reports, and removes itself when the time is up</key>
+	<string>一个保留调试日志用于报告的小型系统任务，时间到后会自行移除</string>
+	<key>A small task every 15 minutes that keeps the index current while Cling is quit</key>
+	<string>每 15 分钟运行一次的小任务，在 Cling 退出时保持索引最新</string>
+	<key>A space or operator as plain text</key>
+	<string>作为纯文本的空格或运算符</string>
+	<key>A word in the name, as typed</key>
+	<string>名称中按原样输入的一个词</string>
+	<key>About</key>
+	<string>关于</string>
+	<key>Accessibility</key>
+	<string>辅助功能</string>
+	<key>Accessibility granted</key>
+	<string>已授予辅助功能权限</string>
+	<key>Action Bar</key>
+	<string>操作栏</string>
+	<key>Action Bar row</key>
+	<string>操作栏行</string>
+	<key>Action Bar styling</key>
+	<string>操作栏样式</string>
+	<key>Action Menu</key>
+	<string>操作菜单</string>
+	<key>Actions</key>
+	<string>操作</string>
+	<key>Actions hint</key>
+	<string>操作提示</string>
+	<key>Activity log</key>
+	<string>活动日志</string>
+	<key>Add</key>
+	<string>添加</string>
+	<key>Add App…</key>
+	<string>添加 App…</string>
+	<key>Add Automatically</key>
+	<string>自动添加</string>
+	<key>Add Finder windows to the results</key>
+	<string>将访达窗口添加到结果中</string>
+	<key>Add a Mac</key>
+	<string>添加一台 Mac</string>
+	<key>Add a path</key>
+	<string>添加路径</string>
+	<key>Add an app to keep the search bar off its dialogs</key>
+	<string>添加 App 以让其对话框不显示搜索栏</string>
+	<key>Add an ignore rule or blocklist entry. Pick how broadly it applies.</key>
+	<string>添加一条忽略规则或阻止列表条目，并选择其适用范围。</string>
+	<key>Add folder</key>
+	<string>添加文件夹</string>
+	<key>Add from Link…</key>
+	<string>从链接添加…</string>
+	<key>Add suggested folders to the results</key>
+	<string>将建议的文件夹添加到结果中</string>
+	<key>Add to %@</key>
+	<string>添加到 %@</string>
+	<key>Add to PATH?</key>
+	<string>添加到 PATH？</string>
+	<key>Add to Stash</key>
+	<string>添加到暂存</string>
+	<key>Add to blocklist</key>
+	<string>添加到阻止列表</string>
+	<key>Add to the report</key>
+	<string>添加到报告中</string>
+	<key>Add: %@</key>
+	<string>添加：%@</string>
+	<key>Added after your search</key>
+	<string>在你的搜索之后添加</string>
+	<key>Added before your search</key>
+	<string>在你的搜索之前添加</string>
+	<key>Adding the logs</key>
+	<string>正在添加日志</string>
+	<key>Adds one rule per selection.</key>
+	<string>为每个选择添加一条规则。</string>
+	<key>Adds one rule per selection. Excludes only what you picked.</key>
+	<string>为每个选择添加一条规则。仅排除你选中的内容。</string>
+	<key>Administrator</key>
+	<string>管理员</string>
+	<key>Administrator account</key>
+	<string>管理员账户</string>
+	<key>Administrator password</key>
+	<string>管理员密码</string>
+	<key>Alfred workflow</key>
+	<string>Alfred 工作流程</string>
+	<key>All %@ libraries</key>
+	<string>所有 %@ 库</string>
+	<key>All .%@ files</key>
+	<string>所有 .%@ 文件</string>
+	<key>All Folder Filters</key>
+	<string>所有文件夹筛选</string>
+	<key>All Quick Filters</key>
+	<string>所有快速筛选</string>
+	<key>All apps: clear out Contents/MacOS, keep binaries</key>
+	<string>所有 App：清空 Contents/MacOS，保留二进制文件</string>
+	<key>All apps: drop Contents/%@</key>
+	<string>所有 App：排除 Contents/%@</string>
+	<key>All devices</key>
+	<string>所有设备</string>
+	<key>All files (clear filters)</key>
+	<string>所有文件（清除筛选）</string>
+	<key>All frameworks: drop bundled Resources</key>
+	<string>所有框架：排除内附的 Resources</string>
+	<key>All items named “%@”</key>
+	<string>所有名为“%@”的项目</string>
+	<key>All localizations</key>
+	<string>所有本地化</string>
+	<key>All locations</key>
+	<string>所有位置</string>
+	<key>All of the listed features will stop working</key>
+	<string>列出的所有功能都将停止工作</string>
+	<key>All “%@” folders</key>
+	<string>所有“%@”文件夹</string>
+	<key>Allow</key>
+	<string>允许</string>
+	<key>Allow agents to control Cling, search files, manage indexes, change settings, write filters</key>
+	<string>允许智能体控制 Cling、搜索文件、管理索引、更改设置、写入筛选</string>
+	<key>Allow agents to write arbitrary scripts</key>
+	<string>允许智能体编写任意脚本</string>
+	<key>Allow agents to write scripts?</key>
+	<string>允许智能体编写脚本？</string>
+	<key>Allow file changes</key>
+	<string>允许文件更改</string>
+	<key>Allowed</key>
+	<string>已允许</string>
+	<key>Always</key>
+	<string>始终</string>
+	<key>Always centered</key>
+	<string>始终居中</string>
+	<key>An AI agent asked for MCP access which allows it to search your files, change indexes and ignore rules, change any setting, and write filters and scripts.
+
+You can also toggle this in Cling's Settings -&gt; MCP.</key>
+	<string>有 AI 智能体请求 MCP 访问权限，这将允许它搜索你的文件、更改索引和忽略规则、更改任何设置，以及编写筛选和脚本。
+
+你也可以在 Cling 的“设置”-&gt;“MCP”中切换此选项。</string>
+	<key>An easy way to create a private link between your devices</key>
+	<string>在你的设备之间轻松创建私有链接的方式</string>
+	<key>An exception makes Cling scan inside folders it would otherwise skip, so the next index may take longer.</key>
+	<string>例外规则会让 Cling 扫描它原本会跳过的文件夹，因此下次建立索引可能需要更长时间。</string>
+	<key>Anchors</key>
+	<string>锚点</string>
+	<key>Any byte, in hex</key>
+	<string>任意字节（十六进制）</string>
+	<key>Any character, by its code</key>
+	<string>任意字符（按编码）</string>
+	<key>App Management</key>
+	<string>App 管理</string>
+	<key>Appears in the Dock and Cmd+Tab</key>
+	<string>显示在程序坞和 Cmd+Tab 中</string>
+	<key>Append</key>
+	<string>追加</string>
+	<key>Applications</key>
+	<string>应用程序</string>
+	<key>Apply &amp; Reindex</key>
+	<string>应用并重新索引</string>
+	<key>Apps</key>
+	<string>App</string>
+	<key>Archive folders before sending?</key>
+	<string>发送前归档文件夹？</string>
+	<key>Archives</key>
+	<string>归档</string>
+	<key>Are you sure?</key>
+	<string>你确定吗？</string>
+	<key>Asked each time</key>
+	<string>每次询问</string>
+	<key>Asked on first use</key>
+	<string>首次使用时询问</string>
+	<key>Asks for an administrator password</key>
+	<string>需要管理员密码</string>
+	<key>At cursor</key>
+	<string>光标处</string>
+	<key>Attach debug info</key>
+	<string>附加调试信息</string>
+	<key>Audio</key>
+	<string>音频</string>
+	<key>Author</key>
+	<string>作者</string>
+	<key>Auto-clear stash</key>
+	<string>自动清空暂存</string>
+	<key>Auto-disable %@ after search</key>
+	<string>搜索后自动禁用 %@</string>
+	<key>Auto-disable filters %@ after search</key>
+	<string>搜索后自动禁用筛选 %@</string>
+	<key>Automation</key>
+	<string>自动化</string>
+	<key>Back to the normal index (⌘⇧E)</key>
+	<string>返回普通索引（⌘⇧E）</string>
+	<key>Background</key>
+	<string>背景</string>
+	<key>Behaviour</key>
+	<string>行为</string>
+	<key>Best for browsing and organizing</key>
+	<string>最适合浏览和整理</string>
+	<key>Best for quick find and act</key>
+	<string>最适合快速查找和操作</string>
+	<key>Blocks paths containing any of these strings anywhere. Prefix a rule with `!` for an exception (e.g. block `.app/Contents/` but keep `!.app/Contents/MacOS/`).</key>
+	<string>阻止路径中任意位置包含这些字符串的路径。在规则前加 `!` 可设为例外（例如阻止 `.app/Contents/` 但保留 `!.app/Contents/MacOS/`）。</string>
+	<key>Bluetooth</key>
+	<string>蓝牙</string>
+	<key>Both</key>
+	<string>两者</string>
+	<key>Both files and folders</key>
+	<string>文件和文件夹</string>
+	<key>Bottom bar</key>
+	<string>底栏</string>
+	<key>Browse...</key>
+	<string>浏览...</string>
+	<key>Browsers using Cling need the new link or QR code to get back in.</key>
+	<string>使用 Cling 的浏览器需要新的链接或二维码才能重新进入。</string>
+	<key>Busy time</key>
+	<string>忙碌时间</string>
+	<key>Bypass file limit</key>
+	<string>绕过文件数限制</string>
+	<key>CLI Installed</key>
+	<string>CLI 已安装</string>
+	<key>Calendars</key>
+	<string>日历</string>
+	<key>Cancel</key>
+	<string>取消</string>
+	<key>Cancel All</key>
+	<string>全部取消</string>
+	<key>Cancel indexing %@</key>
+	<string>取消索引 %@</string>
+	<key>Changes made by other computers won't be seen live</key>
+	<string>其他电脑所做的更改不会实时显示</string>
+	<key>Changes per minute over the last 10 minutes</key>
+	<string>过去 10 分钟内每分钟的更改数</string>
+	<key>Cheap. Changes made on this Mac and other devices appear in real time, when the drive is connected. Changes made on the server itself will appear at the next reindex. Needs a connection password saved in the Keychain.</key>
+	<string>开销低。驱动器连接时，这台 Mac 和其他设备上所做的更改会实时出现。服务器本身所做的更改将在下次重新索引时出现。需要将连接密码保存在钥匙串中。</string>
+	<key>Cheapest. Changes made on this Mac appear instantly without accessing the network. Changes made on other devices appear at the next reindex (every %@).</key>
+	<string>开销最低。这台 Mac 上所做的更改无需访问网络即可立即出现。其他设备上的更改将在下次重新索引时出现（每 %@）。</string>
+	<key>Check</key>
+	<string>检查</string>
+	<key>Check for updates (current version: v%@)</key>
+	<string>检查更新（当前版本：v%@）</string>
+	<key>Check the internet connection and try again</key>
+	<string>请检查网络连接后重试</string>
+	<key>Check whether a file or folder is excluded by an ignore rule or the blocklist, and add it back.</key>
+	<string>检查文件或文件夹是否被忽略规则或阻止列表排除，并将其加回。</string>
+	<key>Choose app…</key>
+	<string>选取 App…</string>
+	<key>Choose the window background appearance.</key>
+	<string>选择窗口背景外观。</string>
+	<key>Choose which locations Cling indexes for search.</key>
+	<string>选择 Cling 为搜索建立索引的位置。</string>
+	<key>Choose…</key>
+	<string>选取…</string>
+	<key>Clear</key>
+	<string>清除</string>
+	<key>Clear All</key>
+	<string>全部清除</string>
+	<key>Clear Stash</key>
+	<string>清空暂存</string>
+	<key>Clear hotkey</key>
+	<string>清除快捷键</string>
+	<key>Clear process output</key>
+	<string>清除进程输出</string>
+	<key>Clear search bar</key>
+	<string>清除搜索栏</string>
+	<key>Clear this volume's ignore rules (no rules is the default)</key>
+	<string>清除此宗卷的忽略规则（默认无规则）</string>
+	<key>Click it to summon Cling, click again to hide it.</key>
+	<string>点按它以唤出 Cling，再次点按则隐藏。</string>
+	<key>Click to start indexing</key>
+	<string>点按开始索引</string>
+	<key>Click to start indexing %@</key>
+	<string>点按开始索引 %@</string>
+	<key>Cling Stash</key>
+	<string>Cling 暂存</string>
+	<key>Cling Stash (built-in)</key>
+	<string>Cling 暂存（内置）</string>
+	<key>Cling integration on file save/open dialogs</key>
+	<string>在文件存储/打开对话框中集成 Cling</string>
+	<key>Cling launches automatically after login</key>
+	<string>登录后自动启动 Cling</string>
+	<key>Cling watches up to %lld folders, and other computers can't delete them while they are watched.</key>
+	<string>Cling 最多监视 %lld 个文件夹，在被监视期间其他电脑无法删除它们。</string>
+	<key>Cling will parse historical file events at launch, which will take longer, and indexes can become stale and require full reindexing</key>
+	<string>Cling 将在启动时解析历史文件事件，这会花费更长时间，且索引可能过时并需要完全重新索引</string>
+	<key>Cling's CLI is missing from the app bundle, so the MCP server cannot run.</key>
+	<string>Cling 的 CLI 在 App 包中缺失，因此无法运行 MCP 服务器。</string>
+	<key>ClingCLI binary not found in app bundle</key>
+	<string>在 App 包中找不到 ClingCLI 二进制文件</string>
+	<key>Close</key>
+	<string>关闭</string>
+	<key>Cloud Storage</key>
+	<string>云存储</string>
+	<key>Code</key>
+	<string>代码</string>
+	<key>Collapse duplicate events, keeping the latest change per file</key>
+	<string>合并重复事件，为每个文件保留最新更改</string>
+	<key>Collect</key>
+	<string>收集</string>
+	<key>Collect again</key>
+	<string>重新收集</string>
+	<key>Collecting · %lld s left</key>
+	<string>正在收集 · 剩余 %lld 秒</string>
+	<key>Collecting…</key>
+	<string>正在收集…</string>
+	<key>Collects %lld seconds of detailed logs. Try to reproduce the issue after clicking Collect.</key>
+	<string>收集 %lld 秒的详细日志。点按“收集”后请尝试复现问题。</string>
+	<key>Command</key>
+	<string>Command</string>
+	<key>Command Line Tool</key>
+	<string>命令行工具</string>
+	<key>Command line</key>
+	<string>命令行</string>
+	<key>Command-click moves an action between the bar and the menu</key>
+	<string>按住 Command 点按可在操作栏和菜单之间移动操作</string>
+	<key>Compact</key>
+	<string>紧凑</string>
+	<key>Complete</key>
+	<string>完成</string>
+	<key>Compress</key>
+	<string>压缩</string>
+	<key>Confirm downloads over</key>
+	<string>确认下载超过</string>
+	<key>Connected · %@</key>
+	<string>已连接 · %@</string>
+	<key>Construct the query using the controls below or edit the raw query directly. They are equivalent as the fields translate into a raw query themselves.</key>
+	<string>使用下方控件构建查询，或直接编辑原始查询。两者等价，因为各字段本身也会转换为原始查询。</string>
+	<key>Contact form</key>
+	<string>联系表单</string>
+	<key>Contact the developer</key>
+	<string>联系开发者</string>
+	<key>Content search needs Pro</key>
+	<string>内容搜索需要 Pro</string>
+	<key>Contents</key>
+	<string>内容</string>
+	<key>Continue</key>
+	<string>继续</string>
+	<key>Continue Without</key>
+	<string>继续但不使用</string>
+	<key>Control</key>
+	<string>Control</string>
+	<key>Controls when this script shows up in the picker for the selected files.</key>
+	<string>控制此脚本何时出现在所选文件的选取器中。</string>
+	<key>Copied</key>
+	<string>已拷贝</string>
+	<key>Copied!</key>
+	<string>已拷贝！</string>
+	<key>Copies the line</key>
+	<string>拷贝该行</string>
+	<key>Copy</key>
+	<string>拷贝</string>
+	<key>Copy Filename</key>
+	<string>拷贝文件名</string>
+	<key>Copy Filenames</key>
+	<string>拷贝文件名</string>
+	<key>Copy Files To...</key>
+	<string>拷贝文件到...</string>
+	<key>Copy Path</key>
+	<string>拷贝路径</string>
+	<key>Copy Paths</key>
+	<string>拷贝路径</string>
+	<key>Copy again</key>
+	<string>再次拷贝</string>
+	<key>Copy filenames</key>
+	<string>拷贝文件名</string>
+	<key>Copy link</key>
+	<string>拷贝链接</string>
+	<key>Copy link &amp; share</key>
+	<string>拷贝链接并共享</string>
+	<key>Copy message</key>
+	<string>拷贝信息</string>
+	<key>Copy paths</key>
+	<string>拷贝路径</string>
+	<key>Copy the filenames of the selected files</key>
+	<string>拷贝所选文件的文件名</string>
+	<key>Copy the selected files to a folder</key>
+	<string>将所选文件拷贝到文件夹</string>
+	<key>Copy to Clipboard</key>
+	<string>拷贝到剪贴板</string>
+	<key>Copy to…</key>
+	<string>拷贝到…</string>
+	<key>Couldn't collect debug info: %@</key>
+	<string>无法收集调试信息：%@</string>
+	<key>Couldn't collect logs</key>
+	<string>无法收集日志</string>
+	<key>Couldn't create a link</key>
+	<string>无法创建链接</string>
+	<key>Couldn't download</key>
+	<string>无法下载</string>
+	<key>Couldn't download “%@” from %@</key>
+	<string>无法从 %2$@ 下载“%1$@”</string>
+	<key>Couldn't keep logs: %@</key>
+	<string>无法保留日志：%@</string>
+	<key>Couldn't reach the feedback server</key>
+	<string>无法连接反馈服务器</string>
+	<key>Counting…</key>
+	<string>正在统计…</string>
+	<key>Covers %lld of %lld selected.</key>
+	<string>覆盖 %1$lld / %2$lld 个选中项。</string>
+	<key>Covers all %lld selected.</key>
+	<string>覆盖全部选中的 %lld 项。</string>
+	<key>Create archive &amp; send</key>
+	<string>创建归档并发送</string>
+	<key>Created %@</key>
+	<string>创建于 %@</string>
+	<key>Creating link…</key>
+	<string>正在创建链接…</string>
+	<key>Custom</key>
+	<string>自定义</string>
+	<key>Cycle example queries in the search field placeholder.</key>
+	<string>在搜索框占位符中轮换显示示例查询。</string>
+	<key>Date Modified</key>
+	<string>修改日期</string>
+	<key>Dates</key>
+	<string>日期</string>
+	<key>Debug logs attached</key>
+	<string>已附加调试日志</string>
+	<key>Default Apps</key>
+	<string>默认 App</string>
+	<key>Default link expiration</key>
+	<string>默认链接有效期</string>
+	<key>Default results</key>
+	<string>默认结果</string>
+	<key>Delete</key>
+	<string>删除</string>
+	<key>Delete %@?</key>
+	<string>删除 %@？</string>
+	<key>Delete cached index for %@</key>
+	<string>删除 %@ 的缓存索引</string>
+	<key>Delete filter</key>
+	<string>删除筛选</string>
+	<key>Delete the Everything index too? (%@)</key>
+	<string>同时删除 Everything 索引？（%@）</string>
+	<key>Delete the Everything index?</key>
+	<string>删除 Everything 索引？</string>
+	<key>Delete…</key>
+	<string>删除…</string>
+	<key>Density</key>
+	<string>密度</string>
+	<key>Description</key>
+	<string>描述</string>
+	<key>Description…</key>
+	<string>描述…</string>
+	<key>Desktop App</key>
+	<string>桌面 App</string>
+	<key>Destination folder</key>
+	<string>目标文件夹</string>
+	<key>Destructive</key>
+	<string>破坏性</string>
+	<key>Device Control and Data Access</key>
+	<string>设备控制与数据访问</string>
+	<key>Devices</key>
+	<string>设备</string>
+	<key>Differentiate left/right modifier keys</key>
+	<string>区分左/右修饰键</string>
+	<key>Dim status bar</key>
+	<string>调暗状态栏</string>
+	<key>Disable this rule</key>
+	<string>禁用此规则</string>
+	<key>Disabled</key>
+	<string>已禁用</string>
+	<key>Disconnected</key>
+	<string>已断开连接</string>
+	<key>Disconnected Volumes</key>
+	<string>已断开连接的宗卷</string>
+	<key>Discord</key>
+	<string>Discord</string>
+	<key>Discord channel</key>
+	<string>Discord 频道</string>
+	<key>Dismiss</key>
+	<string>忽略</string>
+	<key>Display with the cursor</key>
+	<string>在光标处显示</string>
+	<key>Display with the focused window</key>
+	<string>在聚焦窗口处显示</string>
+	<key>Dock icon</key>
+	<string>程序坞图标</string>
+	<key>Don't Allow</key>
+	<string>不允许</string>
+	<key>Don't close the window when clicking outside the app.</key>
+	<string>点按 App 外部时不要关闭窗口。</string>
+	<key>Done</key>
+	<string>完成</string>
+	<key>Done editing text</key>
+	<string>完成文本编辑</string>
+	<key>Double-check the path. The file or folder must exist on disk to be indexed.</key>
+	<string>请仔细检查路径。文件或文件夹必须存在于磁盘上才能被索引。</string>
+	<key>Double-tap this modifier key to instantly hide or show all three rows at once.</key>
+	<string>双击此修饰键可立即同时隐藏或显示全部三行。</string>
+	<key>Download</key>
+	<string>下载</string>
+	<key>Download notices won't be shown</key>
+	<string>不会显示下载通知</string>
+	<key>Downloading “%@” from %@ · %lld%%</key>
+	<string>正在从 %2$@ 下载“%1$@” · %3$lld%%</string>
+	<key>Drag and drop to zone</key>
+	<string>拖放到区域</string>
+	<key>Drive</key>
+	<string>驱动器</string>
+	<key>Drives</key>
+	<string>驱动器</string>
+	<key>Drives &amp; Volumes</key>
+	<string>驱动器与宗卷</string>
+	<key>Drop a file or folder anywhere, or type a path above</key>
+	<string>将文件或文件夹拖放到任意位置，或在上方输入路径</string>
+	<key>Drop into %@</key>
+	<string>拖入 %@</string>
+	<key>Drop into %@ using a real drag-drop event</key>
+	<string>使用真实的拖放事件拖入 %@</string>
+	<key>Drop to Focused Element</key>
+	<string>拖放到聚焦元素</string>
+	<key>Drop to Zone</key>
+	<string>拖放到区域</string>
+	<key>Drops the subfolders inside every app's MacOS folder (plugins, data) while keeping the executables searchable.</key>
+	<string>排除每个 App 的 MacOS 文件夹内的子文件夹（插件、数据），同时保留可执行文件可搜索。</string>
+	<key>Duplicate</key>
+	<string>制作副本</string>
+	<key>ERRORS</key>
+	<string>错误</string>
+	<key>Each link stops working when its timer runs out, or the moment you stop the transfer.</key>
+	<string>每个链接在倒计时结束后失效，或在你停止传输时立即失效。</string>
+	<key>Each volume can have its own `.fsignore` file using gitignore syntax. Paths excluded via the context menu are written here.</key>
+	<string>每个宗卷都可以有自己的 `.fsignore` 文件，使用 gitignore 语法。通过上下文菜单排除的路径会写入这里。</string>
+	<key>Edit as text</key>
+	<string>以文本编辑</string>
+	<key>Edit filters</key>
+	<string>编辑筛选</string>
+	<key>Edit filters…</key>
+	<string>编辑筛选…</string>
+	<key>Edit in %@</key>
+	<string>在 %@ 中编辑</string>
+	<key>Edit mode</key>
+	<string>编辑模式</string>
+	<key>Edit script in %@ (⌘⇧%@</key>
+	<string>在 %1$@ 中编辑脚本（⌘⇧%2$@</string>
+	<key>Editor</key>
+	<string>编辑器</string>
+	<key>Edit…</key>
+	<string>编辑…</string>
+	<key>Either one inside the file</key>
+	<string>文件中的任意一个</string>
+	<key>Eject latency</key>
+	<string>推出延迟</string>
+	<key>Eligibility</key>
+	<string>资格</string>
+	<key>Email</key>
+	<string>电子邮件</string>
+	<key>Empty</key>
+	<string>空</string>
+	<key>Empty folder</key>
+	<string>空文件夹</string>
+	<key>Empty query and no selection after %@ with Cling hidden</key>
+	<string>查询为空且无选择 %@ 后隐藏 Cling</string>
+	<key>Enable Everything index</key>
+	<string>启用 Everything 索引</string>
+	<key>Enable MCP</key>
+	<string>启用 MCP</string>
+	<key>Enable at least one row above to use the double-tap toggle.</key>
+	<string>请先启用上方至少一行，才能使用双击切换。</string>
+	<key>Enable file server</key>
+	<string>启用文件服务器</string>
+	<key>Enable global hotkey</key>
+	<string>启用全局快捷键</string>
+	<key>Enable this rule</key>
+	<string>启用此规则</string>
+	<key>Enter key pastes paths to frontmost terminal</key>
+	<string>按 Enter 键将路径粘贴到前台终端</string>
+	<key>Esc key action</key>
+	<string>Esc 键操作</string>
+	<key>Escapes</key>
+	<string>转义</string>
+	<key>Events</key>
+	<string>事件</string>
+	<key>Every word must appear</key>
+	<string>每个词都必须出现</string>
+	<key>Every word must appear, at least one in the name</key>
+	<string>每个词都必须出现，且至少一个在名称中</string>
+	<key>Everything in a parent folder</key>
+	<string>父文件夹中的所有内容</string>
+	<key>Everything: every file on the local disks, nothing excluded (⌘⇧E)</key>
+	<string>Everything：本地磁盘上的所有文件，不排除任何内容（⌘⇧E）</string>
+	<key>Everywhere</key>
+	<string>所有位置</string>
+	<key>Exact</key>
+	<string>精确</string>
+	<key>Exact search</key>
+	<string>精确搜索</string>
+	<key>Exact search: words from the name, as typed (⌘⇧X)</key>
+	<string>精确搜索：名称中的词按原样输入（⌘⇧X）</string>
+	<key>Exact text, not fuzzy</key>
+	<string>精确文本，非模糊</string>
+	<key>Exactly these %lld paths</key>
+	<string>正好是这 %lld 个路径</string>
+	<key>Exactly these %lld paths (recommended)</key>
+	<string>正好是这 %lld 个路径（推荐）</string>
+	<key>Exactly this path (recommended)</key>
+	<string>正好是此路径（推荐）</string>
+	<key>Example: **`%@`** *(%@)*</key>
+	<string>示例：**`%1$@`** *(%2$@)*</string>
+	<key>Exclude</key>
+	<string>排除</string>
+	<key>Exclude &amp; Apply</key>
+	<string>排除并应用</string>
+	<key>Exclude from Index...</key>
+	<string>从索引中排除...</string>
+	<key>Exclude from index</key>
+	<string>从索引中排除</string>
+	<key>Excluded Paths</key>
+	<string>排除的路径</string>
+	<key>Excluded apps</key>
+	<string>排除的 App</string>
+	<key>Excluded by these rules</key>
+	<string>被这些规则排除</string>
+	<key>Excludes a whole folder above the selection. Click a segment to choose how far up.</key>
+	<string>排除所选位置之上的整个文件夹。点按某个路径片段可选择向上到哪一级。</string>
+	<key>Excludes any .%@ file here. Click to exclude any name.</key>
+	<string>排除此处的所有 .%@ 文件。点按以排除所有同名内容。</string>
+	<key>Excludes any name here. Click to use the literal name again.</key>
+	<string>排除此处的所有同名内容。点按以恢复使用字面名称。</string>
+	<key>Excludes anything named `%@` at any depth.</key>
+	<string>排除任意层级的名为 `%@` 的内容。</string>
+	<key>Excludes every `.%@` file in %@.</key>
+	<string>排除 %2$@ 中的所有 `.%1$@` 文件。</string>
+	<key>Excludes only this path, nothing else.</key>
+	<string>仅排除此路径，不排除其他内容。</string>
+	<key>Exclusion rule</key>
+	<string>排除规则</string>
+	<key>Execute script</key>
+	<string>执行脚本</string>
+	<key>Expensive. Every change appears in real time, even those made by the server itself. Limited to %lld folders.</key>
+	<string>开销高。每项更改都会实时出现，包括服务器本身所做的更改。限于 %lld 个文件夹。</string>
+	<key>Expensive. Every change appears in real time, even those made by the server itself. Limited to %lld folders. The selected folders can't be deleted while watched by Cling.</key>
+	<string>开销高。每项更改都会实时出现，包括服务器本身所做的更改。限于 %lld 个文件夹。被 Cling 监视期间，所选文件夹无法删除。</string>
+	<key>Expired</key>
+	<string>已过期</string>
+	<key>Expires in %@</key>
+	<string>%@ 后过期</string>
+	<key>Expiring now</key>
+	<string>即将过期</string>
+	<key>Export Results List</key>
+	<string>导出结果列表</string>
+	<key>Extension table</key>
+	<string>扩展名表</string>
+	<key>Extensions</key>
+	<string>扩展名</string>
+	<key>External Volumes</key>
+	<string>外部宗卷</string>
+	<key>External drives</key>
+	<string>外部驱动器</string>
+	<key>External drives have no Everything index, so it stays off while searching them</key>
+	<string>外部驱动器没有 Everything 索引，因此搜索它们时该索引保持关闭</string>
+	<key>Failed</key>
+	<string>失败</string>
+	<key>Failed to install CLI: %@</key>
+	<string>安装 CLI 失败：%@</string>
+	<key>Fast blocklist rule. Undone with a blocklist `!` exception (it prunes folders before ignore-file negation can apply).</key>
+	<string>快速阻止列表规则。可通过阻止列表中的 `!` 例外撤销（它会在忽略文件的否定规则生效前先剔除文件夹）。</string>
+	<key>Fast file search for your Mac</key>
+	<string>为你的 Mac 提供快速文件搜索</string>
+	<key>Fast matching applied on every scope before the ignore files. Blocks paths that start with any of these strings.</key>
+	<string>在每个范围中先于忽略文件应用的快速匹配。阻止以这些字符串中任意一个开头的路径。</string>
+	<key>Feedback sent</key>
+	<string>反馈已发送</string>
+	<key>Fetching...</key>
+	<string>正在获取...</string>
+	<key>File Dialogs</key>
+	<string>文件对话框</string>
+	<key>File count</key>
+	<string>文件数</string>
+	<key>File count mismatch: expected %lld lines, got %lld.</key>
+	<string>文件数不匹配：预期 %1$lld 行，实际 %2$lld 行。</string>
+	<key>File downloaded</key>
+	<string>文件已下载</string>
+	<key>File events watcher scope</key>
+	<string>文件事件监视范围</string>
+	<key>File extensions (same as .a .b)</key>
+	<string>文件扩展名（等同 .a .b）</string>
+	<key>File extensions all the indexes share, kept once for all of them</key>
+	<string>所有索引共用的文件扩展名，只保留一份</string>
+	<key>File not found</key>
+	<string>找不到文件</string>
+	<key>File operations</key>
+	<string>文件操作</string>
+	<key>File server</key>
+	<string>文件服务器</string>
+	<key>File size comparison (kb, mb, gb)</key>
+	<string>文件大小比较（kb、mb、gb）</string>
+	<key>File types</key>
+	<string>文件类型</string>
+	<key>Filename</key>
+	<string>文件名</string>
+	<key>Filename cannot be empty.</key>
+	<string>文件名不能为空。</string>
+	<key>Filename cannot contain '/'.</key>
+	<string>文件名不能包含“/”。</string>
+	<key>Files</key>
+	<string>文件</string>
+	<key>Files &amp; Folders</key>
+	<string>文件和文件夹</string>
+	<key>Files and Folders</key>
+	<string>文件和文件夹</string>
+	<key>Files in those folders won't be found when searching by name or path</key>
+	<string>按名称或路径搜索时，这些文件夹中的文件将不会被找到</string>
+	<key>Files modified after/before a specific date</key>
+	<string>在指定日期之后/之前修改的文件</string>
+	<key>Files modified in a date range</key>
+	<string>在日期范围内修改的文件</string>
+	<key>Files modified in a specific month or day</key>
+	<string>在指定月份或日期修改的文件</string>
+	<key>Files modified this/last week/month/ year</key>
+	<string>本周/上周/本月/上月/今年/去年修改的文件</string>
+	<key>Files only (hide folders)</key>
+	<string>仅文件（隐藏文件夹）</string>
+	<key>Files only (hide when folders are selected)</key>
+	<string>仅文件（选中文件夹时隐藏）</string>
+	<key>Files only (same as !/)</key>
+	<string>仅文件（等同 !/）</string>
+	<key>Files travel straight from your Mac to whoever opens the link. They're never uploaded to a server or stored anywhere else.</key>
+	<string>文件直接从你的 Mac 传输给打开链接的人，绝不会上传到服务器或存储在其他任何地方。</string>
+	<key>Files…</key>
+	<string>文件…</string>
+	<key>Filter Editor</key>
+	<string>筛选编辑器</string>
+	<key>Filter apps...</key>
+	<string>筛选 App...</string>
+	<key>Filter by file type (or *.ext)</key>
+	<string>按文件类型筛选（或 *.ext）</string>
+	<key>Filter name</key>
+	<string>筛选名称</string>
+	<key>Filter not found</key>
+	<string>找不到筛选</string>
+	<key>Filters</key>
+	<string>筛选</string>
+	<key>Finder tag</key>
+	<string>访达标签</string>
+	<key>Finder windows</key>
+	<string>访达窗口</string>
+	<key>Focus automatically</key>
+	<string>自动聚焦</string>
+	<key>Focus search bar</key>
+	<string>聚焦搜索栏</string>
+	<key>Focus the search bar</key>
+	<string>聚焦搜索栏</string>
+	<key>Folder</key>
+	<string>文件夹</string>
+	<key>Folder Filters</key>
+	<string>文件夹筛选</string>
+	<key>Folder filter</key>
+	<string>文件夹筛选</string>
+	<key>Folder filters</key>
+	<string>文件夹筛选</string>
+	<key>Folder icons</key>
+	<string>文件夹图标</string>
+	<key>Folders</key>
+	<string>文件夹</string>
+	<key>Folders only</key>
+	<string>仅文件夹</string>
+	<key>Folders only (hide when files are selected)</key>
+	<string>仅文件夹（选中文件时隐藏）</string>
+	<key>Fonts</key>
+	<string>字体</string>
+	<key>Frees %@. The next Everything search walks the local disks again to rebuild it.</key>
+	<string>释放 %@。下次 Everything 搜索时会重新遍历本地磁盘以重建。</string>
+	<key>Freezes the list, the index keeps updating</key>
+	<string>冻结列表，索引继续更新</string>
+	<key>From Settings &gt; File server on that Mac</key>
+	<string>在那台 Mac 的“设置”&gt;“文件服务器”中获取</string>
+	<key>Full Disk Access</key>
+	<string>完全磁盘访问权限</string>
+	<key>Full query, e.g.: .png in:~/Desktop !draft</key>
+	<string>完整查询，例如：.png in:~/Desktop !draft</string>
+	<key>Full update dialog</key>
+	<string>完整更新对话框</string>
+	<key>Fuzzy</key>
+	<string>模糊</string>
+	<key>Fuzzy can match `wrd` to `Word`, Exact needs typing `word` exactly</key>
+	<string>模糊搜索可将 `wrd` 匹配到 `Word`，精确搜索则需要原样输入 `word`</string>
+	<key>Fuzzy match: the letters in order, anywhere in the path</key>
+	<string>模糊匹配：字母按顺序出现，位置不限</string>
+	<key>General</key>
+	<string>通用</string>
+	<key>Gentle reminder in the status bar</key>
+	<string>状态栏中的温和提醒</string>
+	<key>Get Alfred</key>
+	<string>获取 Alfred</string>
+	<key>Get Certificate</key>
+	<string>获取证书</string>
+	<key>Get Info</key>
+	<string>显示简介</string>
+	<key>Get Started</key>
+	<string>开始使用</string>
+	<key>Get Tailscale for Mac</key>
+	<string>获取 macOS 版 Tailscale</string>
+	<key>Get an HTTPS certificate for this Mac?</key>
+	<string>为这台 Mac 获取 HTTPS 证书？</string>
+	<key>Glassy</key>
+	<string>玻璃</string>
+	<key>Global Blocklist · Contains matching</key>
+	<string>全局阻止列表 · 包含匹配</string>
+	<key>Global Blocklist · Prefix matching</key>
+	<string>全局阻止列表 · 前缀匹配</string>
+	<key>Global blocklist (contains)</key>
+	<string>全局阻止列表（包含）</string>
+	<key>Global blocklist (prefix)</key>
+	<string>全局阻止列表（前缀）</string>
+	<key>Global hotkey</key>
+	<string>全局快捷键</string>
+	<key>Go to</key>
+	<string>前往</string>
+	<key>Got it</key>
+	<string>知道了</string>
+	<key>Grant Accessibility</key>
+	<string>授予辅助功能权限</string>
+	<key>Grant Full Disk Access</key>
+	<string>授予完全磁盘访问权限</string>
+	<key>Grant in System Settings</key>
+	<string>在系统设置中授予</string>
+	<key>Granted</key>
+	<string>已授予</string>
+	<key>Groups similar selections so fewer rules cover everything you picked.</key>
+	<string>将相似的选择分组，用更少的规则覆盖你选中的所有内容。</string>
+	<key>HTTPS on Tailscale</key>
+	<string>Tailscale 上的 HTTPS</string>
+	<key>Healthy</key>
+	<string>正常</string>
+	<key>Hidden</key>
+	<string>隐藏</string>
+	<key>Hidden files</key>
+	<string>隐藏文件</string>
+	<key>Hide "Open with" row</key>
+	<string>隐藏“打开方式”行</string>
+	<key>Hide %@</key>
+	<string>隐藏 %@</string>
+	<key>Hide %@: its panel opens only from here</key>
+	<string>隐藏 %@：其面板只能从这里打开</string>
+	<key>Hide Cling</key>
+	<string>隐藏 Cling</string>
+	<key>Hide Cling's search when saving and opening files in these apps</key>
+	<string>在这些 App 中存储和打开文件时隐藏 Cling 的搜索</string>
+	<key>Hide Folder from Events</key>
+	<string>在事件中隐藏文件夹</string>
+	<key>Hide Folders from Events</key>
+	<string>在事件中隐藏文件夹</string>
+	<key>Hide a file type</key>
+	<string>隐藏文件类型</string>
+	<key>Hide a folder</key>
+	<string>隐藏文件夹</string>
+	<key>Hide action buttons row</key>
+	<string>隐藏操作按钮行</string>
+	<key>Hide anything containing this</key>
+	<string>隐藏所有包含此内容的内容</string>
+	<key>Hide from Events</key>
+	<string>从事件中隐藏</string>
+	<key>Hide script row</key>
+	<string>隐藏脚本行</string>
+	<key>Hide system files</key>
+	<string>隐藏系统文件</string>
+	<key>Hide the preview panel</key>
+	<string>隐藏预览面板</string>
+	<key>Hold ⌘ to peek at any action's shortcut, or change them in Settings → Shortcuts.</key>
+	<string>按住 ⌘ 可查看任意操作的快捷键，或在“设置”→“快捷键”中更改。</string>
+	<key>Home</key>
+	<string>个人</string>
+	<key>Home Ignore File</key>
+	<string>个人文件夹忽略文件</string>
+	<key>Home ignore file (~/.fsignore)</key>
+	<string>个人文件夹忽略文件（~/.fsignore）</string>
+	<key>Hotkey</key>
+	<string>快捷键</string>
+	<key>Hotkey: </key>
+	<string>快捷键：</string>
+	<key>Hotkeys</key>
+	<string>快捷键</string>
+	<key>How a query matches file names</key>
+	<string>查询如何匹配文件名</string>
+	<key>How long Cling held up the drive's last eject</key>
+	<string>Cling 上次阻止驱动器推出的时长</string>
+	<key>How long the drive takes to answer for each file Cling checks</key>
+	<string>驱动器响应 Cling 检查每个文件所需的时长</string>
+	<key>How long the last search took</key>
+	<string>上次搜索耗时</string>
+	<key>How the default search interface should look</key>
+	<string>默认搜索界面的外观</string>
+	<key>Icon</key>
+	<string>图标</string>
+	<key>Icon + Text</key>
+	<string>图标 + 文本</string>
+	<key>Icon for paths on this drive</key>
+	<string>此驱动器上路径的图标</string>
+	<key>Icon only</key>
+	<string>仅图标</string>
+	<key>Icon\r$ finds custom folder icons, with Everything on</key>
+	<string>开启 Everything 时，Icon\r$ 会找到自定义文件夹图标</string>
+	<key>Images</key>
+	<string>图像</string>
+	<key>In %@ layout, %@ is %@. Pick another key.</key>
+	<string>在 %1$@ 布局中，%2$@ 是 %3$@。请选择其他键。</string>
+	<key>In memory</key>
+	<string>内存中</string>
+	<key>Index</key>
+	<string>索引</string>
+	<key>Index Exclusions</key>
+	<string>索引排除项</string>
+	<key>Index external or network drives</key>
+	<string>为外部或网络驱动器建立索引</string>
+	<key>Index external or network drives so their files show up in search. Each volume can have its own `.fsignore`, editable under Exclusions.</key>
+	<string>为外部或网络驱动器建立索引，使其文件出现在搜索中。每个宗卷都可以有自己的 `.fsignore`，可在“排除项”中编辑。</string>
+	<key>Index new volumes automatically</key>
+	<string>自动索引新宗卷</string>
+	<key>Index size</key>
+	<string>索引大小</string>
+	<key>Index stats</key>
+	<string>索引统计</string>
+	<key>Index the files and folders that the server marks hidden (Samba hides every name that starts with a dot)</key>
+	<string>索引服务器标记为隐藏的文件和文件夹（Samba 会隐藏所有以点开头的名称）</string>
+	<key>Indexed only</key>
+	<string>仅已索引</string>
+	<key>Indexing %@...</key>
+	<string>正在索引 %@...</string>
+	<key>Indexing in progress...</key>
+	<string>正在索引...</string>
+	<key>Indexing paused: memory is low</key>
+	<string>索引已暂停：内存不足</string>
+	<key>Install</key>
+	<string>安装</string>
+	<key>Install by hand</key>
+	<string>手动安装</string>
+	<key>Install in</key>
+	<string>安装到</string>
+	<key>Installation Failed</key>
+	<string>安装失败</string>
+	<key>Installed `cling` CLI to %@</key>
+	<string>已将 `cling` CLI 安装到 %@</string>
+	<key>Installed at %@</key>
+	<string>安装于 %@</string>
+	<key>Installs `cling` to `~/.local/bin/` for searching from the terminal.</key>
+	<string>将 `cling` 安装到 `~/.local/bin/`，以便从终端搜索。</string>
+	<key>Interface</key>
+	<string>界面</string>
+	<key>Just %@: clear out Contents/MacOS, keep binaries</key>
+	<string>仅 %@：清空 Contents/MacOS，保留二进制文件</string>
+	<key>Just %@: drop Contents/%@</key>
+	<string>仅 %1$@：排除 Contents/%2$@</string>
+	<key>Just this %@ library</key>
+	<string>仅此 %@ 库</string>
+	<key>Just this library</key>
+	<string>仅此库</string>
+	<key>Keep</key>
+	<string>保留</string>
+	<key>Keep Cling running</key>
+	<string>保持 Cling 运行</string>
+	<key>Keep above windows</key>
+	<string>保持在窗口上层</string>
+	<key>Keep debug logs</key>
+	<string>保留调试日志</string>
+	<key>Keep for</key>
+	<string>保留时长</string>
+	<key>Keep hidden files in their own section</key>
+	<string>将隐藏文件保留在单独分区中</string>
+	<key>Keep the current index until the next scheduled reindex</key>
+	<string>保留当前索引，直到下次计划重新索引</string>
+	<key>Keep window open when app is in background</key>
+	<string>App 在后台时保持窗口打开</string>
+	<key>Keyboard</key>
+	<string>键盘</string>
+	<key>Keyboard Shortcuts</key>
+	<string>键盘快捷键</string>
+	<key>Keychain item</key>
+	<string>钥匙串项目</string>
+	<key>Labels</key>
+	<string>标签</string>
+	<key>Language</key>
+	<string>语言</string>
+	<key>Last 3 days</key>
+	<string>最近 3 天</string>
+	<key>Last 30 days</key>
+	<string>最近 30 天</string>
+	<key>Last 6 hours</key>
+	<string>最近 6 小时</string>
+	<key>Last 7 days</key>
+	<string>最近 7 天</string>
+	<key>Last Run</key>
+	<string>上次运行</string>
+	<key>Last day</key>
+	<string>最近一天</string>
+	<key>Last full index</key>
+	<string>上次完整索引</string>
+	<key>Last hour</key>
+	<string>最近一小时</string>
+	<key>Last position</key>
+	<string>上次位置</string>
+	<key>Last search took about %@</key>
+	<string>上次搜索耗时约 %@</string>
+	<key>Launch at login</key>
+	<string>登录时启动</string>
+	<key>Launch reminder</key>
+	<string>启动提醒</string>
+	<key>Launchers</key>
+	<string>启动器</string>
+	<key>Let agents control Cling through MCP?</key>
+	<string>允许智能体通过 MCP 控制 Cling？</string>
+	<key>Let “%@” search this Mac?</key>
+	<string>允许“%@”搜索这台 Mac？</string>
+	<key>Library</key>
+	<string>资源库</string>
+	<key>License &amp; updates</key>
+	<string>许可证与更新</string>
+	<key>Limit results to entries at most N folders below the search root. -1 = unlimited.</key>
+	<string>将结果限制在搜索根目录以下最多 N 层文件夹内。-1 = 不限制。</string>
+	<key>Limited to the file types this dialog accepts</key>
+	<string>限于此对话框接受的文件类型</string>
+	<key>Link copied</key>
+	<string>链接已拷贝</string>
+	<key>Link expiration</key>
+	<string>链接有效期</string>
+	<key>Link expires</key>
+	<string>链接过期时间</string>
+	<key>Links expire on their own</key>
+	<string>链接会自动过期</string>
+	<key>Live Updates</key>
+	<string>实时更新</string>
+	<key>Live changes</key>
+	<string>实时更改</string>
+	<key>Live file events from All devices on SMB shares</key>
+	<string>来自 SMB 共享上所有设备的实时文件事件</string>
+	<key>Live updates off</key>
+	<string>实时更新已关闭</string>
+	<key>Loading Everything…</key>
+	<string>正在加载 Everything…</string>
+	<key>Local Network</key>
+	<string>本地网络</string>
+	<key>Local network</key>
+	<string>本地网络</string>
+	<key>Localizations except Base and English</key>
+	<string>除 Base 和 English 之外的本地化</string>
+	<key>Location Services</key>
+	<string>定位服务</string>
+	<key>Logs from the last 3 days</key>
+	<string>最近 3 天的日志</string>
+	<key>Logs from the last 30 days</key>
+	<string>最近 30 天的日志</string>
+	<key>Logs from the last 6 hours</key>
+	<string>最近 6 小时的日志</string>
+	<key>Logs from the last 7 days</key>
+	<string>最近 7 天的日志</string>
+	<key>Logs from the last day</key>
+	<string>最近一天的日志</string>
+	<key>Logs from the last hour</key>
+	<string>最近一小时的日志</string>
+	<key>Logs, index status, settings and crash reports</key>
+	<string>日志、索引状态、设置和崩溃报告</string>
+	<key>Longest a change took to reach search over the last 10 minutes</key>
+	<string>过去 10 分钟内更改到达搜索的最长耗时</string>
+	<key>Looking for Macs…</key>
+	<string>正在查找 Mac…</string>
+	<key>MB</key>
+	<string>MB</string>
+	<key>Mac devices on the local network won't be found or searched</key>
+	<string>不会发现或搜索本地网络上的 Mac 设备</string>
+	<key>Mac filter</key>
+	<string>Mac 筛选</string>
+	<key>Macs</key>
+	<string>Mac</string>
+	<key>Mail attachments</key>
+	<string>邮件附件</string>
+	<key>Main display</key>
+	<string>主显示器</string>
+	<key>Match</key>
+	<string>匹配</string>
+	<key>Matches any .%@ file here. Click to match any name.</key>
+	<string>匹配此处的所有 .%@ 文件。点按以匹配所有同名内容。</string>
+	<key>Matches any name here. Click to use the literal name again.</key>
+	<string>匹配此处的所有同名内容。点按以恢复使用字面名称。</string>
+	<key>Matches files changed in an interval (h, d, w, m, y, or 7days)</key>
+	<string>匹配在某个时间间隔内发生更改的文件（h、d、w、m、y 或 7days）</string>
+	<key>Matches files created in that year, month or day</key>
+	<string>匹配在该年、月或日创建的文件</string>
+	<key>Matching</key>
+	<string>匹配方式</string>
+	<key>Max depth</key>
+	<string>最大深度</string>
+	<key>Max results</key>
+	<string>最大结果数</string>
+	<key>Maximum number of results to show in the search results.</key>
+	<string>搜索结果中显示的最大结果数。</string>
+	<key>Maximum selected files</key>
+	<string>最大所选文件数</string>
+	<key>Measured while the drive was being written to, when macOS slows Cling's reads to keep out of the way</key>
+	<string>在驱动器正被写入时测量，此时 macOS 会减慢 Cling 的读取速度以避免干扰</string>
+	<key>Menu Bar and Dock</key>
+	<string>菜单栏与程序坞</string>
+	<key>Menu bar icon</key>
+	<string>菜单栏图标</string>
+	<key>Messages attachments</key>
+	<string>信息附件</string>
+	<key>Microphone</key>
+	<string>麦克风</string>
+	<key>Minimum query length</key>
+	<string>最短查询长度</string>
+	<key>Minimum selected files</key>
+	<string>最小所选文件数</string>
+	<key>Mix freely:</key>
+	<string>自由混用：</string>
+	<key>Modified %@</key>
+	<string>修改于 %@</string>
+	<key>More actions</key>
+	<string>更多操作</string>
+	<key>Move</key>
+	<string>移动</string>
+	<key>Move Files To...</key>
+	<string>移动文件到...</string>
+	<key>Move the selected files to a folder</key>
+	<string>将所选文件移动到文件夹</string>
+	<key>Move to Action Bar</key>
+	<string>移到操作栏</string>
+	<key>Move to Action Menu</key>
+	<string>移到操作菜单</string>
+	<key>Move to Trash</key>
+	<string>移到废纸篓</string>
+	<key>Move to trash</key>
+	<string>移到废纸篓</string>
+	<key>Move to…</key>
+	<string>移到…</string>
+	<key>Movies</key>
+	<string>影片</string>
+	<key>Music Library</key>
+	<string>音乐资料库</string>
+	<key>Name</key>
+	<string>名称</string>
+	<key>Needed for file types in the dialog search bar and the logs collected by “Send debug data”</key>
+	<string>用于对话框搜索栏中的文件类型，以及“发送调试数据”收集的日志</string>
+	<key>Needed for indexing Desktop, Documents and Downloads in the Home scope when Full Disk Access is not granted</key>
+	<string>未授予完全磁盘访问权限时，用于在“个人”范围中索引“桌面”、“文稿”和“下载”</string>
+	<key>Needed for indexing Mail and Messages attachments, Voice Memos and other apps' data, the Trash, the Photos, Music and TV libraries</key>
+	<string>用于索引“邮件”和“信息”附件、“语音备忘录”及其他 App 的数据、废纸篓，以及“照片”、“音乐”和“视频”资料库</string>
+	<key>Needed for the following features: File server, searching other Mac devices (Pro), “Send securely” to devices on the same network</key>
+	<string>用于以下功能：文件服务器、搜索其他 Mac 设备（Pro）、“安全发送”到同一网络上的设备</string>
+	<key>Needed for the “File downloaded” notices of “Send securely”</key>
+	<string>用于“安全发送”的“文件已下载”通知</string>
+	<key>Needed for the “Get Info” action and the “Finder windows” section of the dialog search bar</key>
+	<string>用于“显示简介”操作，以及对话框搜索栏中的“访达窗口”分区</string>
+	<key>Needed for the “Keep debug logs” feature</key>
+	<string>用于“保留调试日志”功能</string>
+	<key>Needs a %@ licence</key>
+	<string>需要 %@ 许可证</string>
+	<key>Network</key>
+	<string>网络</string>
+	<key>Never</key>
+	<string>从不</string>
+	<key>New Filter</key>
+	<string>新建筛选</string>
+	<key>New Folder</key>
+	<string>新建文件夹</string>
+	<key>New Folder Filter</key>
+	<string>新建文件夹筛选</string>
+	<key>New Quick Filter</key>
+	<string>新建快速筛选</string>
+	<key>New Script</key>
+	<string>新建脚本</string>
+	<key>Next file</key>
+	<string>下一个文件</string>
+	<key>No %@ key in %@ layout. Pick another key.</key>
+	<string>在 %2$@ 布局中没有 %1$@ 键。请选择其他键。</string>
+	<key>No Dock icon, stays out of the way</key>
+	<string>不显示程序坞图标，避免打扰</string>
+	<key>No disconnected volumes</key>
+	<string>没有已断开连接的宗卷</string>
+	<key>No external volumes connected.</key>
+	<string>没有连接外部宗卷。</string>
+	<key>No folder filters yet</key>
+	<string>还没有文件夹筛选</string>
+	<key>No folders</key>
+	<string>没有文件夹</string>
+	<key>No ignore rule or blocklist entry matches this path. It should already be in the index. If it's missing, a reindex will pick it up.</key>
+	<string>没有忽略规则或阻止列表条目匹配此路径。它应该已在索引中。如果缺失，重新索引会将其收录。</string>
+	<key>No output</key>
+	<string>无输出</string>
+	<key>No permission</key>
+	<string>无权限</string>
+	<key>No quick filters yet</key>
+	<string>还没有快速筛选</string>
+	<key>No results</key>
+	<string>无结果</string>
+	<key>No rule groups yet. Use Edit as text below to add rules.</key>
+	<string>还没有规则组。请使用下方的“以文本编辑”添加规则。</string>
+	<key>No saved password</key>
+	<string>没有已存储的密码</string>
+	<key>No scripts found in %@</key>
+	<string>在 %@ 中找不到脚本</string>
+	<key>No scripts yet</key>
+	<string>还没有脚本</string>
+	<key>No selection</key>
+	<string>无选择</string>
+	<key>No transfers yet</key>
+	<string>还没有传输</string>
+	<key>None</key>
+	<string>无</string>
+	<key>Not allowed</key>
+	<string>不允许</string>
+	<key>Not asked</key>
+	<string>未询问</string>
+	<key>Not connected to a network</key>
+	<string>未连接到网络</string>
+	<key>Not excluded by any rule</key>
+	<string>未被任何规则排除</string>
+	<key>Not granted</key>
+	<string>未授予</string>
+	<key>Not indexed</key>
+	<string>未索引</string>
+	<key>Not inside any indexed location</key>
+	<string>不在任何已索引的位置中</string>
+	<key>Not inside the file</key>
+	<string>不在文件内</string>
+	<key>Not installed on this Mac.</key>
+	<string>此 Mac 上未安装。</string>
+	<key>Not now</key>
+	<string>暂不</string>
+	<key>Not reachable</key>
+	<string>不可达</string>
+	<key>Not seeing it? A file or folder may be excluded from the index.</key>
+	<string>没看到？文件或文件夹可能已被排除在索引之外。</string>
+	<key>Nothing exists at that path</key>
+	<string>该路径下没有任何内容</string>
+	<key>Nothing indexed here</key>
+	<string>此处未索引任何内容</string>
+	<key>Nothing leaves your Mac</key>
+	<string>任何内容都不会离开你的 Mac</string>
+	<key>Nothing to add</key>
+	<string>没有可添加的内容</string>
+	<key>Notifications</key>
+	<string>通知</string>
+	<key>OK</key>
+	<string>好</string>
+	<key>OUTPUT</key>
+	<string>输出</string>
+	<key>Off</key>
+	<string>关闭</string>
+	<key>On</key>
+	<string>开启</string>
+	<key>On by default</key>
+	<string>默认开启</string>
+	<key>On disk</key>
+	<string>磁盘上</string>
+	<key>Online only</key>
+	<string>仅在线</string>
+	<key>Only non-debug logs will be kept on disk</key>
+	<string>磁盘上只会保留非调试日志</string>
+	<key>Opaque</key>
+	<string>不透明</string>
+	<key>Open</key>
+	<string>打开</string>
+	<key>Open #%@ on the %@ server</key>
+	<string>在 %2$@ 服务器上打开 #%1$@</string>
+	<key>Open Discord</key>
+	<string>打开 Discord</string>
+	<key>Open Externally</key>
+	<string>在外部打开</string>
+	<key>Open System Settings</key>
+	<string>打开系统设置</string>
+	<key>Open Tailscale</key>
+	<string>打开 Tailscale</string>
+	<key>Open With</key>
+	<string>打开方式</string>
+	<key>Open With row</key>
+	<string>“打开方式”行</string>
+	<key>Open With…</key>
+	<string>打开方式…</string>
+	<key>Open and Save Dialogs</key>
+	<string>打开和存储对话框</string>
+	<key>Open and Save dialogs</key>
+	<string>打开和存储对话框</string>
+	<key>Open dialog integration</key>
+	<string>打开对话框集成</string>
+	<key>Open in %@</key>
+	<string>在 %@ 中打开</string>
+	<key>Open in Editor</key>
+	<string>在编辑器中打开</string>
+	<key>Open in Terminal</key>
+	<string>在终端中打开</string>
+	<key>Open in editor</key>
+	<string>在编辑器中打开</string>
+	<key>Open in external editor</key>
+	<string>在外部编辑器中打开</string>
+	<key>Open the selected files in Terminal</key>
+	<string>在终端中打开所选文件</string>
+	<key>Open the selected files in the configured editor (%@)</key>
+	<string>在配置的编辑器（%@）中打开所选文件</string>
+	<key>Open the selected files with %@</key>
+	<string>用 %@ 打开所选文件</string>
+	<key>Open the selected files with a specific app (⌘O)</key>
+	<string>用指定 App 打开所选文件（⌘O）</string>
+	<key>Open the selected files with their default app</key>
+	<string>用默认 App 打开所选文件</string>
+	<key>Open the update window</key>
+	<string>打开更新窗口</string>
+	<key>Open with %@</key>
+	<string>用 %@ 打开</string>
+	<key>Open with Frontmost App</key>
+	<string>用前台 App 打开</string>
+	<key>Open with app hotkeys will appear here</key>
+	<string>打开方式 App 的快捷键会显示在这里</string>
+	<key>Open with: %@</key>
+	<string>打开方式：%@</string>
+	<key>Opens the extension in the Raycast Store</key>
+	<string>在 Raycast Store 中打开扩展</string>
+	<key>Optimise with Clop</key>
+	<string>用 Clop 优化</string>
+	<key>Option</key>
+	<string>Option</string>
+	<key>Optional</key>
+	<string>可选</string>
+	<key>Other</key>
+	<string>其他</string>
+	<key>Other apps' data</key>
+	<string>其他 App 的数据</string>
+	<key>Over %lld s behind for %lld of the last %lld minutes</key>
+	<string>过去 %3$lld 分钟中有 %2$lld 分钟落后超过 %1$lld 秒</string>
+	<key>Override auto-disable</key>
+	<string>覆盖自动禁用</string>
+	<key>PATH export command copied to clipboard. Paste it into your shell config.</key>
+	<string>PATH 导出命令已拷贝到剪贴板。请将其粘贴到 shell 配置中。</string>
+	<key>PATH updated. Restart your shell to apply.</key>
+	<string>PATH 已更新。请重启 shell 以生效。</string>
+	<key>PDF invoices</key>
+	<string>PDF 发票</string>
+	<key>PDFs</key>
+	<string>PDF</string>
+	<key>PDFs and Word documents</key>
+	<string>PDF 和 Word 文档</string>
+	<key>PNGs that aren't screenshots</key>
+	<string>不是截图的 PNG 文件</string>
+	<key>Pairing link</key>
+	<string>配对链接</string>
+	<key>Passwords and accounts</key>
+	<string>密码与账户</string>
+	<key>Paste the message (⌘V) and send it</key>
+	<string>粘贴信息（⌘V）并发送</string>
+	<key>Paste the paths of the selected files to the frontmost app</key>
+	<string>将所选文件的路径粘贴到前台 App</string>
+	<key>Paste to %@</key>
+	<string>粘贴到 %@</string>
+	<key>Paste to Frontmost</key>
+	<string>粘贴到前台应用</string>
+	<key>Path</key>
+	<string>路径</string>
+	<key>Paths</key>
+	<string>路径</string>
+	<key>Pause</key>
+	<string>暂停</string>
+	<key>Per-file latency</key>
+	<string>每文件延迟</string>
+	<key>Permanently delete the selected files</key>
+	<string>永久删除所选文件</string>
+	<key>Permissions</key>
+	<string>权限</string>
+	<key>Permissions…</key>
+	<string>权限…</string>
+	<key>Phone</key>
+	<string>电话</string>
+	<key>Photos</key>
+	<string>照片</string>
+	<key>Photos Library</key>
+	<string>照片图库</string>
+	<key>Photos/ finds the folder and its files</key>
+	<string>Photos/ 会找到该文件夹及其文件</string>
+	<key>Pick a screen zone with the keyboard, then drop the files there</key>
+	<string>用键盘选择屏幕区域，然后将文件拖放到那里</string>
+	<key>Pin</key>
+	<string>固定</string>
+	<key>Pin to desktop</key>
+	<string>固定到桌面</string>
+	<key>Pin window to keep it on top of other windows (⌘.)</key>
+	<string>固定窗口使其始终位于其他窗口之上（⌘.）</string>
+	<key>Port</key>
+	<string>端口</string>
+	<key>Port %@ is in use on %@</key>
+	<string>%2$@ 上的端口 %1$@ 已被占用</string>
+	<key>Positioning the search bar in native Open and Save dialogs, “Paste to app”, “Drop into app”, “Drag and drop to zone”</key>
+	<string>在系统原生的打开和存储对话框中定位搜索栏、“粘贴到 App”、“拖入 App”、“拖放到区域”</string>
+	<key>Prepend</key>
+	<string>前置</string>
+	<key>Presentations</key>
+	<string>演示文稿</string>
+	<key>Press</key>
+	<string>按下</string>
+	<key>Press Ctrl-Tab to switch between the two interfaces on the fly</key>
+	<string>按 Ctrl-Tab 可在两种界面之间即时切换</string>
+	<key>Press a key</key>
+	<string>请按一个键</string>
+	<key>Press a key to override Cling's automatic ⌘⌃ shortcut, or Escape to clear the override.</key>
+	<string>按一个键可覆盖 Cling 自动设置的 ⌘⌃ 快捷键，按 Escape 可清除覆盖。</string>
+	<key>Preview the selected files</key>
+	<string>预览所选文件</string>
+	<key>Previous file</key>
+	<string>上一个文件</string>
+	<key>Privacy</key>
+	<string>隐私</string>
+	<key>Private conversation</key>
+	<string>私密对话</string>
+	<key>Processor time Cling spent on this drive's changes over the last 10 minutes</key>
+	<string>过去 10 分钟内 Cling 处理此驱动器更改所花费的处理器时间</string>
+	<key>Prune</key>
+	<string>剔除</string>
+	<key>Pruned</key>
+	<string>已剔除</string>
+	<key>Public #%@ channel, debug info stays private</key>
+	<string>公开的 #%@ 频道，调试信息保持私密</string>
+	<key>Query and selection kept until changed</key>
+	<string>查询和选择保持不变，直到更改</string>
+	<key>Quick Filter</key>
+	<string>快速筛选</string>
+	<key>Quick Filters</key>
+	<string>快速筛选</string>
+	<key>Quick Filters: narrow down results without typing often used queries</key>
+	<string>快速筛选：无需反复输入常用查询即可缩小结果范围</string>
+	<key>Quick Look</key>
+	<string>快速查看</string>
+	<key>Quick app shortcuts for opening the selected files.</key>
+	<string>用于打开所选文件的快速 App 快捷键。</string>
+	<key>Quick filter</key>
+	<string>快速筛选</string>
+	<key>Quick filters</key>
+	<string>快速筛选</string>
+	<key>QuickLook</key>
+	<string>快速查看</string>
+	<key>Quit</key>
+	<string>退出</string>
+	<key>Quit Cling (⌘Q)</key>
+	<string>退出 Cling（⌘Q）</string>
+	<key>Rank hidden files below the others (⌘⇧.)</key>
+	<string>将隐藏文件排在其余文件之后（⌘⇧.）</string>
+	<key>Rank hidden files with the others (⌘⇧.)</key>
+	<string>将隐藏文件与其他文件一起排序（⌘⇧.）</string>
+	<key>Raw query</key>
+	<string>原始查询</string>
+	<key>Raycast extension</key>
+	<string>Raycast 扩展</string>
+	<key>Re-add</key>
+	<string>重新添加</string>
+	<key>Ready for Discord</key>
+	<string>可分享到 Discord</string>
+	<key>Recent Files</key>
+	<string>最近的文件</string>
+	<key>Recent apps</key>
+	<string>最近使用的 App</string>
+	<key>Recent files</key>
+	<string>最近的文件</string>
+	<key>Recent folders</key>
+	<string>最近的文件夹</string>
+	<key>Reference %@</key>
+	<string>参考 %@</string>
+	<key>Regular</key>
+	<string>常规</string>
+	<key>Reindex</key>
+	<string>重新索引</string>
+	<key>Reindex %@</key>
+	<string>重新索引 %@</string>
+	<key>Reindex All</key>
+	<string>全部重新索引</string>
+	<key>Reindex Interval: </key>
+	<string>重新索引间隔：</string>
+	<key>Reindex connected drives</key>
+	<string>重新索引已连接的驱动器</string>
+	<key>Reindex excluded path</key>
+	<string>重新索引排除的路径</string>
+	<key>Reindex files</key>
+	<string>重新索引文件</string>
+	<key>Reindex interval</key>
+	<string>重新索引间隔</string>
+	<key>Reindex now</key>
+	<string>立即重新索引</string>
+	<key>Reindex rule</key>
+	<string>重新索引规则</string>
+	<key>Reinstall</key>
+	<string>重新安装</string>
+	<key>Release to check this path</key>
+	<string>松开以检查此路径</string>
+	<key>Remote access</key>
+	<string>远程访问</string>
+	<key>Remove</key>
+	<string>移除</string>
+	<key>Remove %@?</key>
+	<string>移除 %@？</string>
+	<key>Remove Finder windows from the results</key>
+	<string>从结果中移除访达窗口</string>
+	<key>Remove all files from the stash (%@)</key>
+	<string>从暂存中移除所有文件（%@）</string>
+	<key>Remove files from the stash after they've been stashed for this long.</key>
+	<string>文件在暂存中保留如此之久后自动移除。</string>
+	<key>Remove finished transfers from the list</key>
+	<string>从列表中移除已完成的传输</string>
+	<key>Remove from Stash</key>
+	<string>从暂存中移除</string>
+	<key>Remove from blocklist</key>
+	<string>从阻止列表中移除</string>
+	<key>Remove suggested folders from the results</key>
+	<string>从结果中移除建议的文件夹</string>
+	<key>Removes every app's `%@` folder from the index.</key>
+	<string>从索引中移除每个 App 的 `%@` 文件夹。</string>
+	<key>Removes every framework's Resources folder while keeping the library itself.</key>
+	<string>移除每个框架的 Resources 文件夹，同时保留框架本身。</string>
+	<key>Removes the rule and indexes this path again</key>
+	<string>移除此规则并重新索引此路径</string>
+	<key>Removes this one app's `%@` folder.</key>
+	<string>移除此 App 的 `%@` 文件夹。</string>
+	<key>Rename</key>
+	<string>重新命名</string>
+	<key>Rename (batch)...</key>
+	<string>批量重新命名...</string>
+	<key>Rename the script file on disk</key>
+	<string>重新命名磁盘上的脚本文件</string>
+	<key>Rename...</key>
+	<string>重新命名...</string>
+	<key>Replace</key>
+	<string>替换</string>
+	<key>Replace `/Users/%@/` with `~/` when copying or exporting paths.</key>
+	<string>拷贝或导出路径时，将 `/Users/%@/` 替换为 `~/`。</string>
+	<key>Replaces the Home ignore file, the global blocklist, and every per-scope ignore file with Cling's built-in rules. Your custom rules in these lists are removed. Volume ignore files are left untouched.</key>
+	<string>用 Cling 的内置规则替换“个人”忽略文件、全局阻止列表以及每个范围的忽略文件。这些列表中的自定义规则会被移除。宗卷忽略文件保持不变。</string>
+	<key>Replies are sent to %@</key>
+	<string>回复将发送至 %@</string>
+	<key>Reply to</key>
+	<string>回复至</string>
+	<key>Reproduce the issue</key>
+	<string>复现问题</string>
+	<key>Request Access</key>
+	<string>请求访问权限</string>
+	<key>Required</key>
+	<string>必需</string>
+	<key>Reschedule</key>
+	<string>重新安排</string>
+	<key>Reset</key>
+	<string>重置</string>
+	<key>Reset All</key>
+	<string>全部重置</string>
+	<key>Reset All to Default</key>
+	<string>全部重置为默认</string>
+	<key>Reset all exclusion rules to Cling's defaults?</key>
+	<string>将所有排除规则重置为 Cling 的默认值？</string>
+	<key>Reset all shortcuts to defaults</key>
+	<string>将所有快捷键重置为默认值</string>
+	<key>Reset search after</key>
+	<string>在此之后重置搜索</string>
+	<key>Reset to Default</key>
+	<string>重置为默认</string>
+	<key>Respect each project's .gitignore</key>
+	<string>遵循每个项目的 .gitignore</string>
+	<key>Restore Cling's built-in rules for this list</key>
+	<string>为此列表恢复 Cling 的内置规则</string>
+	<key>Result count</key>
+	<string>结果数</string>
+	<key>Results</key>
+	<string>结果</string>
+	<key>Results in **Save** dialogs</key>
+	<string>“**存储**”对话框中的结果</string>
+	<key>Results table</key>
+	<string>结果表格</string>
+	<key>Resume</key>
+	<string>恢复</string>
+	<key>Retry</key>
+	<string>重试</string>
+	<key>Retry with a new link</key>
+	<string>用新链接重试</string>
+	<key>Return, newline or tab in a name</key>
+	<string>名称中的回车、换行或制表符</string>
+	<key>Reveal</key>
+	<string>显示</string>
+	<key>Reveal in %@</key>
+	<string>在 %@ 中显示</string>
+	<key>Root</key>
+	<string>根目录</string>
+	<key>Root (/usr, /bin, /etc, ...)</key>
+	<string>根目录（/usr、/bin、/etc、...）</string>
+	<key>Rows</key>
+	<string>行</string>
+	<key>Rules for the %@ scope (stored in Cling's cache, since this root can't hold a `.fsignore`). Patterns are relative to the scope root.</key>
+	<string>%@ 范围的规则（存储于 Cling 的缓存中，因为这个根目录无法容纳 `.fsignore`）。模式相对于该范围的根目录。</string>
+	<key>Run</key>
+	<string>运行</string>
+	<key>Run %@?</key>
+	<string>运行 %@？</string>
+	<key>Run History</key>
+	<string>运行历史</string>
+	<key>Run history</key>
+	<string>运行历史</string>
+	<key>Run live index compaction</key>
+	<string>运行实时索引压缩</string>
+	<key>Run once per file (sequential)</key>
+	<string>每个文件运行一次（顺序执行）</string>
+	<key>Run scripts on the selected files.</key>
+	<string>对所选文件运行脚本。</string>
+	<key>Run the selected files through a script</key>
+	<string>通过脚本运行所选文件</string>
+	<key>Runs</key>
+	<string>运行次数</string>
+	<key>SMB password in the keychain</key>
+	<string>钥匙串中的 SMB 密码</string>
+	<key>Same as dm: and dc:</key>
+	<string>等同于 dm: 和 dc:</string>
+	<key>Same, limited to this one app.</key>
+	<string>相同，但仅限此 App。</string>
+	<key>Save</key>
+	<string>存储</string>
+	<key>Save current query as a Quick Filter</key>
+	<string>将当前查询存储为快速筛选</string>
+	<key>Save current query as a Quick Filter (⌘S)</key>
+	<string>将当前查询存储为快速筛选（⌘S）</string>
+	<key>Save current query as a Quick Filter…</key>
+	<string>将当前查询存储为快速筛选…</string>
+	<key>Save here</key>
+	<string>存储到此处</string>
+	<key>Save the ignore file and reindex %@</key>
+	<string>存储忽略文件并重新索引 %@</string>
+	<key>Save these rules and reindex</key>
+	<string>存储这些规则并重新索引</string>
+	<key>Saved index</key>
+	<string>已存储的索引</string>
+	<key>Scopes</key>
+	<string>范围</string>
+	<key>Screen &amp; System Audio Recording</key>
+	<string>屏幕与系统音频录制</string>
+	<key>Screen Recording</key>
+	<string>屏幕录制</string>
+	<key>Script</key>
+	<string>脚本</string>
+	<key>Script Editor</key>
+	<string>脚本编辑器</string>
+	<key>Script failed to start. No output was captured.</key>
+	<string>脚本启动失败。未捕获到输出。</string>
+	<key>Script hotkeys will appear here</key>
+	<string>脚本快捷键会显示在这里</string>
+	<key>Script output</key>
+	<string>脚本输出</string>
+	<key>Script runner</key>
+	<string>脚本运行器</string>
+	<key>Scripts</key>
+	<string>脚本</string>
+	<key>Scripts row</key>
+	<string>脚本行</string>
+	<key>Search</key>
+	<string>搜索</string>
+	<key>Search %@</key>
+	<string>搜索 %@</string>
+	<key>Search Mode</key>
+	<string>搜索模式</string>
+	<key>Search Scopes</key>
+	<string>搜索范围</string>
+	<key>Search all files</key>
+	<string>搜索所有文件</string>
+	<key>Search bar</key>
+	<string>搜索栏</string>
+	<key>Search bar hint</key>
+	<string>搜索栏提示</string>
+	<key>Search field</key>
+	<string>搜索框</string>
+	<key>Search files…</key>
+	<string>搜索文件…</string>
+	<key>Search folders…</key>
+	<string>搜索文件夹…</string>
+	<key>Search history</key>
+	<string>搜索历史</string>
+	<key>Search in</key>
+	<string>搜索位置</string>
+	<key>Search in Folder</key>
+	<string>在文件夹中搜索</string>
+	<key>Search in folder</key>
+	<string>在文件夹中搜索</string>
+	<key>Search inside</key>
+	<string>搜索内部</string>
+	<key>Search only</key>
+	<string>仅搜索</string>
+	<key>Search only inside a folder</key>
+	<string>仅在文件夹内搜索</string>
+	<key>Search slow drives too</key>
+	<string>也搜索慢速驱动器</string>
+	<key>Search syntax</key>
+	<string>搜索语法</string>
+	<key>Search syntax reference</key>
+	<string>搜索语法参考</string>
+	<key>Search syntax reference (%@)</key>
+	<string>搜索语法参考（%@）</string>
+	<key>Search time</key>
+	<string>搜索时间</string>
+	<key>Search was limited to Spotlight's index to keep search quick, click to search everything</key>
+	<string>为保持搜索快速，搜索仅限于 Spotlight 的索引，点按可搜索所有内容</string>
+	<key>Search window</key>
+	<string>搜索窗口</string>
+	<key>Search with Cling</key>
+	<string>用 Cling 搜索</string>
+	<key>Searches</key>
+	<string>搜索</string>
+	<key>Searches all indexed files without any filters</key>
+	<string>搜索所有已索引的文件，不应用任何筛选</string>
+	<key>Searches file contents. Same as [text]</key>
+	<string>搜索文件内容。等同于 [text]</string>
+	<key>Searches in %@</key>
+	<string>在 %@ 中搜索</string>
+	<key>Searches inside: %@</key>
+	<string>搜索内部：%@</string>
+	<key>Searching inside files, tags and authors needs Cling Pro. [text] terms were searched in file names instead</key>
+	<string>搜索文件内容、标签和作者需要 Cling Pro。[text] 词项已改为在文件名中搜索</string>
+	<key>Searching on the %@ drive was skipped because its read speed is too slow, click to search anyway</key>
+	<string>已跳过对 %@ 驱动器的搜索，因为其读取速度过慢，点按仍要搜索</string>
+	<key>Searching on the %@ drives was skipped because their read speed is too slow, click to search anyway</key>
+	<string>已跳过对 %@ 驱动器的搜索，因为其读取速度过慢，点按仍要搜索</string>
+	<key>See more</key>
+	<string>查看更多</string>
+	<key>Select Shelf App</key>
+	<string>选择搁架应用</string>
+	<key>Select Terminal App</key>
+	<string>选择终端 App</string>
+	<key>Select Text Editor App</key>
+	<string>选择文本编辑器 App</string>
+	<key>Select a script to edit</key>
+	<string>选择要编辑的脚本</string>
+	<key>Select volumes to index automatically</key>
+	<string>选择要自动索引的宗卷</string>
+	<key>Selected path</key>
+	<string>所选路径</string>
+	<key>Send Securely</key>
+	<string>安全发送</string>
+	<key>Send debug data…</key>
+	<string>发送调试数据…</string>
+	<key>Send error reports</key>
+	<string>发送错误报告</string>
+	<key>Send feedback</key>
+	<string>发送反馈</string>
+	<key>Send securely</key>
+	<string>安全发送</string>
+	<key>Sending…</key>
+	<string>正在发送…</string>
+	<key>Server</key>
+	<string>服务器</string>
+	<key>Server unreachable</key>
+	<string>服务器不可达</string>
+	<key>Settings</key>
+	<string>设置</string>
+	<key>Settings ⌘,</key>
+	<string>设置 ⌘,</string>
+	<key>Settings…</key>
+	<string>设置…</string>
+	<key>Several file types at once</key>
+	<string>同时多种文件类型</string>
+	<key>Share</key>
+	<string>共享</string>
+	<key>Share anonymous crash and error reports so issues can be found and fixed faster.</key>
+	<string>共享匿名崩溃和错误报告，以便更快发现并修复问题。</string>
+	<key>Share files over a private link that expires on its own</key>
+	<string>通过自动过期的私有链接共享文件</string>
+	<key>Share the current selection as a new room with its own link</key>
+	<string>将当前选择作为新房间共享，并拥有独立链接</string>
+	<key>Share the selected files over a private link that's copied to your clipboard. Files transfer straight from your Mac, so a link works only while you're sharing it and stops when it expires.</key>
+	<string>通过已拷贝到剪贴板的私有链接共享所选文件。文件直接从你的 Mac 传输，因此链接仅在你共享期间有效，并在过期时停止。</string>
+	<key>Shelve</key>
+	<string>搁置</string>
+	<key>Shelve the selected files in %@</key>
+	<string>将所选文件搁置到 %@</string>
+	<key>Shift</key>
+	<string>Shift</string>
+	<key>Shortcuts moved off the buttons</key>
+	<string>已从按钮移除的快捷键</string>
+	<key>Show %@</key>
+	<string>显示 %@</string>
+	<key>Show Action Bar background</key>
+	<string>显示操作栏背景</string>
+	<key>Show Action Menu</key>
+	<string>显示操作菜单</string>
+	<key>Show Cling at launch</key>
+	<string>启动时显示 Cling</string>
+	<key>Show Cling icons for access without a hotkey</key>
+	<string>显示 Cling 图标以便无需快捷键即可访问</string>
+	<key>Show Cling in the Dock as a regular app.</key>
+	<string>在程序坞中将 Cling 显示为普通 App。</string>
+	<key>Show Dock icon</key>
+	<string>显示程序坞图标</string>
+	<key>Show confirmation before running</key>
+	<string>运行前显示确认</string>
+	<key>Show file</key>
+	<string>显示文件</string>
+	<key>Show files</key>
+	<string>显示文件</string>
+	<key>Show hidden</key>
+	<string>显示隐藏项</string>
+	<key>Show in %@</key>
+	<string>在 %@ 中显示</string>
+	<key>Show in Finder</key>
+	<string>在访达中显示</string>
+	<key>Show in default results</key>
+	<string>在默认结果中显示</string>
+	<key>Show menu bar icon</key>
+	<string>显示菜单栏图标</string>
+	<key>Show only on specific file types</key>
+	<string>仅在特定文件类型上显示</string>
+	<key>Show or hide Cling</key>
+	<string>显示或隐藏 Cling</string>
+	<key>Show output when finished</key>
+	<string>完成后显示输出</string>
+	<key>Show results from this Mac without picking it in the filter menu</key>
+	<string>显示来自这台 Mac 的结果，无需在筛选菜单中选取</string>
+	<key>Show search hints</key>
+	<string>显示搜索提示</string>
+	<key>Show segment dividers</key>
+	<string>显示分段分隔线</string>
+	<key>Show the main window or the search bar when Cling is first launched.</key>
+	<string>Cling 首次启动时显示主窗口或搜索栏。</string>
+	<key>Show the material behind the Action Bar</key>
+	<string>显示操作栏后方材质</string>
+	<key>Show the selected files in %@</key>
+	<string>在 %@ 中显示所选文件</string>
+	<key>Show window on</key>
+	<string>显示窗口于</string>
+	<key>Show/hide shortcut</key>
+	<string>显示/隐藏快捷键</string>
+	<key>Shown</key>
+	<string>已显示</string>
+	<key>Sign Out</key>
+	<string>退出登录</string>
+	<key>Sign in with the same account on all devices</key>
+	<string>在所有设备上使用同一账户登录</string>
+	<key>Sign out all devices</key>
+	<string>退出所有设备的登录</string>
+	<key>Sign out all devices?</key>
+	<string>退出所有设备的登录？</string>
+	<key>Sign-in refused</key>
+	<string>登录被拒绝</string>
+	<key>Size</key>
+	<string>大小</string>
+	<key>Skip</key>
+	<string>跳过</string>
+	<key>Skip searching app contents, hidden files, Library and System folders when Exact search is enabled</key>
+	<string>启用精确搜索时，跳过搜索 App 内容、隐藏文件、“资源库”和“系统”文件夹</string>
+	<key>Skips `.lproj` folders but keeps `Base.lproj` and `en.lproj`.</key>
+	<string>跳过 `.lproj` 文件夹，但保留 `Base.lproj` 和 `en.lproj`。</string>
+	<key>Skips every `%@` directory anywhere. Fast global blocklist rule.</key>
+	<string>跳过任意位置的所有 `%@` 目录。快速全局阻止列表规则。</string>
+	<key>Skips every `.lproj` language folder, anywhere.</key>
+	<string>跳过任意位置的所有 `.lproj` 语言文件夹。</string>
+	<key>Skips every hidden `%@` directory anywhere. Fast global blocklist rule.</key>
+	<string>跳过任意位置的所有隐藏 `%@` 目录。快速全局阻止列表规则。</string>
+	<key>Skips the contents of `%@`.</key>
+	<string>跳过 `%@` 的内容。</string>
+	<key>Skips the contents of every `%@` package.</key>
+	<string>跳过每个 `%@` 包的内容。</string>
+	<key>Slow</key>
+	<string>缓慢</string>
+	<key>Slowest event</key>
+	<string>最慢事件</string>
+	<key>Something seen in a picture</key>
+	<string>图片中看到的内容</string>
+	<key>Sort</key>
+	<string>排序</string>
+	<key>Sort by Date</key>
+	<string>按日期排序</string>
+	<key>Sort by Name</key>
+	<string>按名称排序</string>
+	<key>Sort by Path</key>
+	<string>按路径排序</string>
+	<key>Sort by Relevance</key>
+	<string>按相关性排序</string>
+	<key>Sort by Size</key>
+	<string>按大小排序</string>
+	<key>Sort by score (%@)</key>
+	<string>按分数排序（%@）</string>
+	<key>Sorting</key>
+	<string>排序方式</string>
+	<key>Source: %@</key>
+	<string>来源：%@</string>
+	<key>Space</key>
+	<string>空格</string>
+	<key>Space-separated dot-less extensions. e.g. jpg png pdf tar.gz</key>
+	<string>以空格分隔、不带点的扩展名，例如 jpg png pdf tar.gz</string>
+	<key>Spreadsheets</key>
+	<string>电子表格</string>
+	<key>Standard account</key>
+	<string>标准账户</string>
+	<key>Start typing to find files and folders as soon as the dialog appears</key>
+	<string>对话框出现后即可开始输入，查找文件和文件夹</string>
+	<key>Stash</key>
+	<string>暂存</string>
+	<key>Stash / shelf app</key>
+	<string>暂存 / 搁架应用</string>
+	<key>Status</key>
+	<string>状态</string>
+	<key>Status bar</key>
+	<string>状态栏</string>
+	<key>Stay within N folders of the search root</key>
+	<string>保持在搜索根目录下 N 层文件夹以内</string>
+	<key>Stays in the index</key>
+	<string>保留在索引中</string>
+	<key>Stays open like a regular app</key>
+	<string>像普通 App 一样保持打开</string>
+	<key>Step through selected files (← →)</key>
+	<string>逐个浏览所选文件（← →）</string>
+	<key>Stop</key>
+	<string>停止</string>
+	<key>Stop search</key>
+	<string>停止搜索</string>
+	<key>Stopped</key>
+	<string>已停止</string>
+	<key>Structured fields</key>
+	<string>结构化字段</string>
+	<key>Struggling</key>
+	<string>吃力</string>
+	<key>Style</key>
+	<string>样式</string>
+	<key>Suggested folders</key>
+	<string>建议的文件夹</string>
+	<key>Summon Cling from any app</key>
+	<string>从任意 App 唤出 Cling</string>
+	<key>Summon Cling from anywhere with a keyboard shortcut.</key>
+	<string>使用键盘快捷键从任意位置唤出 Cling。</string>
+	<key>Summon on hotkey, hide on defocus</key>
+	<string>按快捷键唤出，失去焦点时隐藏</string>
+	<key>Support</key>
+	<string>支持</string>
+	<key>Switch to exact search (⌘⇧X)</key>
+	<string>切换到精确搜索（⌘⇧X）</string>
+	<key>Syntax</key>
+	<string>语法</string>
+	<key>System</key>
+	<string>系统</string>
+	<key>System &amp; App Protection Override</key>
+	<string>系统与 App 保护覆盖</string>
+	<key>System Audio Recording</key>
+	<string>系统音频录制</string>
+	<key>TV Library</key>
+	<string>视频资料库</string>
+	<key>Table</key>
+	<string>表格</string>
+	<key>Tailscale gets it from Let's Encrypt, which lists every certificate in public logs, with this Mac's Tailscale name: %@</key>
+	<string>Tailscale 从 Let's Encrypt 获取证书，其公开日志会记录每个证书，其中包含这台 Mac 的 Tailscale 名称：%@</string>
+	<key>Take the dialog there again</key>
+	<string>再次将对话框带到那里</string>
+	<key>Terminal</key>
+	<string>终端</string>
+	<key>Terminate script</key>
+	<string>终止脚本</string>
+	<key>Text</key>
+	<string>文本</string>
+	<key>Text editor</key>
+	<string>文本编辑器</string>
+	<key>Text inside the file</key>
+	<string>文件内的文本</string>
+	<key>Text only</key>
+	<string>仅文本</string>
+	<key>Text size</key>
+	<string>文本大小</string>
+	<key>That Mac didn't answer</key>
+	<string>那台 Mac 未响应</string>
+	<key>That isn't a pairing link</key>
+	<string>这不是配对链接</string>
+	<key>That link has expired</key>
+	<string>该链接已过期</string>
+	<key>The Keychain has no password for the account this share was mounted with</key>
+	<string>钥匙串中没有挂载此共享所用账户的密码</string>
+	<key>The Stash action (⌘S) pins files to a Stash section above the results, or hands them to a shelf app like Yoink or Dropover.</key>
+	<string>“暂存”操作（⌘S）会把文件固定到结果上方的“暂存”分区，或交给 Yoink、Dropover 等搁架应用。</string>
+	<key>The bar of buttons under the results: Open, Copy, Trash, Rename, etc.</key>
+	<string>结果下方的按钮栏：打开、拷贝、废纸篓、重新命名等。</string>
+	<key>The cached index for this volume will be deleted. Reconnect the drive to index it again.</key>
+	<string>此宗卷的缓存索引将被删除。请重新连接驱动器以再次索引。</string>
+	<key>The hotkey, the dialog search bar and the file server won't work until Cling is launched manually</key>
+	<string>在手动启动 Cling 之前，快捷键、对话框搜索栏和文件服务器将无法工作</string>
+	<key>The link only works while Cling and your Mac stay awake. The app can be hidden, but if you quit it or the Mac sleeps, the transfer stops.</key>
+	<string>链接仅在 Cling 和你的 Mac 保持唤醒时有效。App 可以隐藏，但如果你退出它或 Mac 休眠，传输就会停止。</string>
+	<key>The report is %@, over the 25 MB limit. Remove a file and send again.</key>
+	<string>报告大小为 %@，超过 25 MB 限制。请移除一个文件后重新发送。</string>
+	<key>The search bar in Open and Save dialogs may guess wrongly what file types are allowed and reports will have less detailed logs</key>
+	<string>打开和存储对话框中的搜索栏可能会错误推断允许的文件类型，报告中的日志也会没那么详细</string>
+	<key>The “Get Info” action will do nothing, and the “Finder windows” section will leave out empty folders and tabs in the background</key>
+	<string>“显示简介”操作将不起作用，“访达窗口”分区将忽略空文件夹和后台标签页</string>
+	<key>The ⋯ menu holds actions you keep out of the bar. Shows only when there are overflow actions.</key>
+	<string>⋯ 菜单存放你从操作栏移出的操作。仅在有溢出操作时显示。</string>
+	<key>These words, in this order</key>
+	<string>这些词，按此顺序</string>
+	<key>Thin separators between action groups</key>
+	<string>操作组之间的细分隔线</string>
+	<key>This Mac only</key>
+	<string>仅这台 Mac</string>
+	<key>This is a trial for the Pro features. After the trial, the app will automatically revert to the free version.</key>
+	<string>这是 Pro 功能的试用。试用结束后，App 将自动恢复为免费版。</string>
+	<key>This path isn't under an enabled search scope or an indexed volume, so Cling never walks it. Enable the matching scope (or volume) in Search settings first.</key>
+	<string>此路径不在已启用的搜索范围或已索引的宗卷下，因此 Cling 不会遍历它。请先在“搜索”设置中启用对应的范围（或宗卷）。</string>
+	<key>This will permanently delete the script file</key>
+	<string>这将永久删除脚本文件</string>
+	<key>Those folders won't be indexed</key>
+	<string>这些文件夹不会被索引</string>
+	<key>Time</key>
+	<string>时间</string>
+	<key>Time in the background before a filter turns off</key>
+	<string>筛选关闭前在后台保留的时间</string>
+	<key>Tint strength when a filter is active</key>
+	<string>筛选启用时的着色强度</string>
+	<key>Tip: paste a path, drop a file anywhere on this sheet, or use Choose. `~` is expanded.</key>
+	<string>提示：粘贴路径、将文件拖放到此表单的任意位置，或使用“选取”。`~` 会展开。</string>
+	<key>Toggle Everything</key>
+	<string>切换 Everything</string>
+	<key>Toggle Exact Search</key>
+	<string>切换精确搜索</string>
+	<key>Toggle Preview</key>
+	<string>切换预览</string>
+	<key>Toggle activity log</key>
+	<string>切换活动日志</string>
+	<key>Toggle all rows by double-tapping</key>
+	<string>双击切换所有行</string>
+	<key>Toggle index size view</key>
+	<string>切换索引大小视图</string>
+	<key>Toggle live index view</key>
+	<string>切换实时索引视图</string>
+	<key>Toggle run history</key>
+	<string>切换运行历史</string>
+	<key>Toggle whole groups on or off. Open Edit as text under any list for full gitignore control.</key>
+	<string>整组开启或关闭。打开任意列表下方的“以文本编辑”可获得完整的 gitignore 控制。</string>
+	<key>Transfers</key>
+	<string>传输</string>
+	<key>Trash</key>
+	<string>废纸篓</string>
+	<key>Try again</key>
+	<string>重试</string>
+	<key>Turn Off</key>
+	<string>关闭</string>
+	<key>Turn On</key>
+	<string>开启</string>
+	<key>Turn on File server in Cling on your other Macs</key>
+	<string>在你的其他 Mac 上开启 Cling 的文件服务器</string>
+	<key>Type %lld or more characters to search</key>
+	<string>输入 %lld 个或更多字符以搜索</string>
+	<key>Type &amp; place</key>
+	<string>输入并放置</string>
+	<key>Unhide</key>
+	<string>取消隐藏</string>
+	<key>Unpin</key>
+	<string>取消固定</string>
+	<key>Unpin window (⌘.)</key>
+	<string>取消固定窗口（⌘.）</string>
+	<key>Until turned off</key>
+	<string>直到手动关闭</string>
+	<key>Upload debug info</key>
+	<string>上传调试信息</string>
+	<key>Use `~/` (tilde) in copied paths</key>
+	<string>在拷贝的路径中使用 `~/`（波浪号）</string>
+	<key>Use name</key>
+	<string>使用名称</string>
+	<key>Used for editing text files.</key>
+	<string>用于编辑文本文件。</string>
+	<key>Used for running shell commands and opening folders.</key>
+	<string>用于运行 shell 命令和打开文件夹。</string>
+	<key>User home directory (`~`) excluding `~/Library`</key>
+	<string>用户个人文件夹（`~`），不含 `~/Library`</string>
+	<key>User library directory (`~/Library`)</key>
+	<string>用户资源库（`~/Library`）</string>
+	<key>Using scripts allows for flexible operations but can be dangerous if not properly verified</key>
+	<string>使用脚本可实现灵活操作，但未经充分核实可能很危险</string>
+	<key>Utility</key>
+	<string>工具</string>
+	<key>Utility: no Dock icon, hides on defocus. Desktop App: regular app window with dock icon.</key>
+	<string>工具：无程序坞图标，失去焦点时隐藏。桌面 App：带程序坞图标的常规 App 窗口。</string>
+	<key>VPN</key>
+	<string>VPN</string>
+	<key>Vibrant</key>
+	<string>鲜艳</string>
+	<key>View script output and errors</key>
+	<string>查看脚本输出和错误</string>
+	<key>Voice Memos</key>
+	<string>语音备忘录</string>
+	<key>Volume Ignore Files</key>
+	<string>宗卷忽略文件</string>
+	<key>Volume filter</key>
+	<string>宗卷筛选</string>
+	<key>Volume ignore file (%@/.fsignore)</key>
+	<string>宗卷忽略文件（%@/.fsignore）</string>
+	<key>Volume not connected, searches cached index</key>
+	<string>宗卷未连接，搜索缓存索引</string>
+	<key>Volume not connected, searching cached index</key>
+	<string>宗卷未连接，正在搜索缓存索引</string>
+	<key>Volumes</key>
+	<string>宗卷</string>
+	<key>Waiting for Tailscale on this Mac</key>
+	<string>正在等待这台 Mac 上的 Tailscale</string>
+	<key>Waiting for the administrator password</key>
+	<string>正在等待管理员密码</string>
+	<key>Waiting for “%@”…</key>
+	<string>正在等待“%@”…</string>
+	<key>Watch Everything</key>
+	<string>监视 Everything</string>
+	<key>Watch everything on %@?</key>
+	<string>监视 %@ 上的所有内容？</string>
+	<key>Watch file events while the app is quit</key>
+	<string>App 退出时也监视文件事件</string>
+	<key>Welcome to Cling</key>
+	<string>欢迎使用 Cling</string>
+	<key>What to show when no query or filter is active.</key>
+	<string>没有活动查询或筛选时显示什么。</string>
+	<key>When a terminal app is frontmost, Enter pastes the selected file paths into it instead of opening them. Turn off if you always prefer to open files on Enter.</key>
+	<string>当终端 App 位于前台时，按 Enter 会将所选文件路径粘贴到其中，而不是打开它们。如果你始终希望按 Enter 打开文件，请关闭此选项。</string>
+	<key>When off, a volume connected for the first time is not indexed until you enable it below. Volumes you've already indexed keep refreshing on their own.</key>
+	<string>关闭时，首次连接的宗卷不会建立索引，直到你在下方启用它。已索引的宗卷会继续自行刷新。</string>
+	<key>While indexing your Home folder, apply every project's own `.gitignore` and `.ignore` files, so build output (like `node_modules`, `target`, `dist`) is skipped per project. Some ignored files (`.env`, built sites) will stop appearing in search.</key>
+	<string>为“个人”文件夹建立索引时，应用每个项目自己的 `.gitignore` 和 `.ignore` 文件，从而按项目跳过构建输出（如 `node_modules`、`target`、`dist`）。一些被忽略的文件（`.env`、构建后的网站）将不再出现在搜索中。</string>
+	<key>Window</key>
+	<string>窗口</string>
+	<key>Window Mode</key>
+	<string>窗口模式</string>
+	<key>Window Style</key>
+	<string>窗口样式</string>
+	<key>Window mode</key>
+	<string>窗口模式</string>
+	<key>Window position</key>
+	<string>窗口位置</string>
+	<key>Window style</key>
+	<string>窗口样式</string>
+	<key>Without it:</key>
+	<string>如果没有它：</string>
+	<key>[Disconnected]</key>
+	<string>[已断开连接]</string>
+	<key>[Indexing...]</key>
+	<string>[正在索引...]</string>
+	<key>[Not indexed]</key>
+	<string>[未索引]</string>
+	<key>\u202F, the narrow space in screenshot names</key>
+	<string>\u202F，截图文件名中的窄空格</string>
+	<key>^report finds Reports, not annual-report</key>
+	<string>^report 会找到 Reports，而不是 annual-report</string>
+	<key>`/Applications`, `/System/Applications`</key>
+	<string>`/Applications`、`/System/Applications`</string>
+	<key>`/System`</key>
+	<string>`/System`</string>
+	<key>`/usr`, `/bin`, `/sbin`, `/opt`, `/etc`, `/Library`, `/var`, `/private`</key>
+	<string>`/usr`、`/bin`、`/sbin`、`/opt`、`/etc`、`/Library`、`/var`、`/private`</string>
+	<key>add rules via Edit as text</key>
+	<string>通过“以文本编辑”添加规则</string>
+	<key>address gone</key>
+	<string>地址已失效</string>
+	<key>app</key>
+	<string>App</string>
+	<key>as CSV</key>
+	<string>为 CSV</string>
+	<key>as JSON</key>
+	<string>为 JSON</string>
+	<key>as TSV</key>
+	<string>为 TSV</string>
+	<key>as plaintext</key>
+	<string>为纯文本</string>
+	<key>blocklist</key>
+	<string>阻止列表</string>
+	<key>blocklist (contains)</key>
+	<string>阻止列表（包含）</string>
+	<key>blocklist (prefix)</key>
+	<string>阻止列表（前缀）</string>
+	<key>byte match</key>
+	<string>字节匹配</string>
+	<key>catching up</key>
+	<string>正在追赶</string>
+	<key>click</key>
+	<string>点按</string>
+	<key>code, without dependencies</key>
+	<string>代码，不含依赖项</string>
+	<key>common image formats</key>
+	<string>常见图片格式</string>
+	<key>configuration files</key>
+	<string>配置文件</string>
+	<key>connecting</key>
+	<string>正在连接</string>
+	<key>depth ≤ %lld</key>
+	<string>深度 ≤ %lld</string>
+	<key>disconnected</key>
+	<string>已断开连接</string>
+	<key>disconnected · %@</key>
+	<string>已断开连接 · %@</string>
+	<key>double tap **`%@`** to hide actions</key>
+	<string>双击 **`%@`** 隐藏操作</string>
+	<key>double tap **`%@`** to show actions</key>
+	<string>双击 **`%@`** 显示操作</string>
+	<key>downloaded disk images</key>
+	<string>已下载的磁盘映像</string>
+	<key>e.g.: .png .jpg .pdf</key>
+	<string>例如：.png .jpg .pdf</string>
+	<key>e.g.: draft .zip node_modules/</key>
+	<string>例如：draft .zip node_modules/</string>
+	<key>email address</key>
+	<string>电子邮件地址</string>
+	<key>encrypted</key>
+	<string>已加密</string>
+	<key>everything</key>
+	<string>所有文件</string>
+	<key>exact text: finds Cats or vacation, not contact</key>
+	<string>精确文本：会找到 Cats 或 vacation，而不是 contact</string>
+	<key>external drives</key>
+	<string>外部驱动器</string>
+	<key>files only</key>
+	<string>仅文件</string>
+	<key>folders only</key>
+	<string>仅文件夹</string>
+	<key>formerly %@</key>
+	<string>原为 %@</string>
+	<key>frontmost app</key>
+	<string>前台 App</string>
+	<key>gitignore rules applied while indexing your Home and Library folders.</key>
+	<string>为“个人”和“资源库”文件夹建立索引时应用的 gitignore 规则。</string>
+	<key>in %@</key>
+	<string>位于 %@</string>
+	<key>indexing</key>
+	<string>正在索引</string>
+	<key>input</key>
+	<string>输入框</string>
+	<key>invoices tagged work</key>
+	<string>标记为 work 的发票</string>
+	<key>invoices that mention a client</key>
+	<string>提到某个客户的发票</string>
+	<key>left</key>
+	<string>左</string>
+	<key>literal match, wildcards not supported here</key>
+	<string>字面匹配，此处不支持通配符</string>
+	<key>macOS asks separately for Desktop, Documents and Downloads</key>
+	<string>macOS 会分别请求“桌面”、“文稿”和“下载”的权限</string>
+	<key>macOS reports critical memory pressure. Indexing resumes a minute after it eases</key>
+	<string>macOS 报告内存压力严重。索引将在压力缓解一分钟后恢复</string>
+	<key>march finds Invoice March.pdf</key>
+	<string>march 会找到 Invoice March.pdf</string>
+	<key>matches your selection</key>
+	<string>与你的选择匹配</string>
+	<key>moves an action between the bar and the menu</key>
+	<string>在操作栏和菜单之间移动操作</string>
+	<key>names ending in notes</key>
+	<string>以 notes 结尾的名称</string>
+	<key>names starting with report</key>
+	<string>以 report 开头的名称</string>
+	<key>needs reindex</key>
+	<string>需要重新索引</string>
+	<key>never</key>
+	<string>从不</string>
+	<key>no files match</key>
+	<string>没有匹配的文件</string>
+	<key>no folders match</key>
+	<string>没有匹配的文件夹</string>
+	<key>no longer matches the target path</key>
+	<string>不再匹配目标路径</string>
+	<key>no longer matches your selection</key>
+	<string>不再匹配你的选择</string>
+	<key>no rules</key>
+	<string>无规则</string>
+	<key>not %@</key>
+	<string>不是 %@</string>
+	<key>not indexed</key>
+	<string>未索引</string>
+	<key>not loaded</key>
+	<string>未加载</string>
+	<key>off</key>
+	<string>关闭</string>
+	<key>offline</key>
+	<string>离线</string>
+	<key>on %@</key>
+	<string>于 %@</string>
+	<key>only the top of Documents</key>
+	<string>仅“文稿”的顶层</string>
+	<key>only your selection</key>
+	<string>仅你的选择</string>
+	<key>over the 25 MB limit</key>
+	<string>超过 25 MB 限制</string>
+	<key>photos with a dog in them</key>
+	<string>有狗的照片</string>
+	<key>press %@ to focus</key>
+	<string>按 %@ 聚焦</string>
+	<key>report$ finds annual-report.pdf</key>
+	<string>report$ 会找到 annual-report.pdf</string>
+	<key>reports changed last month</key>
+	<string>上个月更改的报告</string>
+	<key>reports, skipping drafts</key>
+	<string>报告，跳过草稿</string>
+	<key>right</key>
+	<string>右</string>
+	<key>rprt finds report.pdf</key>
+	<string>rprt 会找到 report.pdf</string>
+	<key>script</key>
+	<string>脚本</string>
+	<key>separated by comma</key>
+	<string>以逗号分隔</string>
+	<key>separated by space</key>
+	<string>以空格分隔</string>
+	<key>separated by space and quoted</key>
+	<string>以空格分隔并加引号</string>
+	<key>shelf app</key>
+	<string>搁架应用</string>
+	<key>still covers this path</key>
+	<string>仍覆盖此路径</string>
+	<key>tab to complete</key>
+	<string>Tab 补全</string>
+	<key>the administrator step failed</key>
+	<string>管理员步骤失败</string>
+	<key>the frontmost app</key>
+	<string>前台 App</string>
+	<key>this file</key>
+	<string>此文件</string>
+	<key>to open the results table</key>
+	<string>打开结果表格</string>
+	<key>to open the search bar</key>
+	<string>打开搜索栏</string>
+	<key>v%@ available</key>
+	<string>v%@ 可用</string>
+	<key>videos over 1 GB</key>
+	<string>超过 1 GB 的视频</string>
+	<key>waiting for quiet</key>
+	<string>等待空闲</string>
+	<key>what happened, and what was searched</key>
+	<string>发生了什么以及搜索了什么</string>
+	<key>window</key>
+	<string>窗口</string>
+	<key>with each file on a separate line</key>
+	<string>每个文件单独一行</string>
+	<key>words from the name, in any order</key>
+	<string>名称中的词，顺序不限</string>
+	<key>would exclude ~%@ indexed items</key>
+	<string>将排除约 %@ 个已索引项目</string>
+	<key>~%@s</key>
+	<string>~%@秒</string>
+	<key>~%lld results</key>
+	<string>约 %lld 个结果</string>
+	<key>~%lldms</key>
+	<string>~%lld毫秒</string>
+	<key>~5000+ results</key>
+	<string>约 5000+ 个结果</string>
+	<key>~90ms</key>
+	<string>~90 毫秒</string>
+	<key>“%@” didn't allow it</key>
+	<string>“%@”未允许此操作</string>
+	<key>“%@” didn't answer</key>
+	<string>“%@”未响应</string>
+	<key>“%@” is this Mac</key>
+	<string>“%@”就是这台 Mac</string>
+	<key>“%@” will see the names of the files Cling indexes here and can download them.</key>
+	<string>“%@”将能看到 Cling 在此处索引的文件名，并可下载这些文件。</string>
+	<key>•</key>
+	<string>•</string>
+	<key>← back</key>
+	<string>← 返回</string>
+	<key>→ open</key>
+	<string>→ 打开</string>
+	<key>→ word by word</key>
+	<string>→ 逐词</string>
+	<key>⇧ Shift</key>
+	<string>⇧ Shift</string>
+	<key>∞</key>
+	<string>∞</string>
+	<key>⌃ Control</key>
+	<string>⌃ Control</string>
+	<key>⌃N/⌃P move through items in a list</key>
+	<string>⌃N/⌃P 在列表中移动</string>
+	<key>⌘ Command</key>
+	<string>⌘ Command</string>
+	<key>⌘+ / ⌘- to change, ⌘0 to reset</key>
+	<string>⌘+ / ⌘- 调整，⌘0 重置</string>
+	<key>⌘E Edit</key>
+	<string>⌘E 编辑</string>
+	<key>⌘M Move to...</key>
+	<string>⌘M 移到...</string>
+	<key>⌘N Create Script</key>
+	<string>⌘N 新建脚本</string>
+	<key>⌘O Open script folder</key>
+	<string>⌘O 打开脚本文件夹</string>
+	<key>⌘S Save</key>
+	<string>⌘S 存储</string>
+	<key>⌘S Shelve in %@</key>
+	<string>⌘S 搁置到 %@</string>
+	<key>⌘T Open in %@</key>
+	<string>⌘T 在 %@ 中打开</string>
+	<key>⌘↓ suggestions</key>
+	<string>⌘↓ 建议</string>
+	<key>⌘⇧⏎</key>
+	<string>⌘⇧⏎</string>
+	<key>⌘⌃ +</key>
+	<string>⌘⌃ +</string>
+	<key>⌘⌃%@</key>
+	<string>⌘⌃%@</string>
+	<key>⌘⏎ %@</key>
+	<string>⌘⏎ %@</string>
+	<key>⌥ +</key>
+	<string>⌥ +</string>
+	<key>⌥ Option</key>
+	<string>⌥ Option</string>
+	<key>⌫ prune</key>
+	<string>⌫ 剔除</string>
+	<key>⏎</key>
+	<string>⏎</string>
+</dict>
+</plist>
